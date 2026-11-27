@@ -1,0 +1,765 @@
+program,period,frequency,scope,indicator,category,unit,value,policy_window,table,source_file,source_row,source_column
+SSDI,2022,annual,disabled_workers_oact,applications,all,count,1804384.0,pre,DIB main,dib.web.txt,83,1
+SSDI,2022,annual,disabled_workers_oact,awards,all,count,543445.0,pre,DIB main,dib.web.txt,83,3
+SSDI,2023,annual,disabled_workers_oact,applications,all,count,1904635.0,pre,DIB main,dib.web.txt,84,1
+SSDI,2023,annual,disabled_workers_oact,awards,all,count,561585.0,pre,DIB main,dib.web.txt,84,3
+SSDI,2024,annual,disabled_workers_oact,applications,all,count,1937040.0,mixed,DIB main,dib.web.txt,85,1
+SSDI,2024,annual,disabled_workers_oact,awards,all,count,629871.0,mixed,DIB main,dib.web.txt,85,3
+SSDI,2025,annual,disabled_workers_oact,applications,all,count,1930414.0,post,DIB main,dib.web.txt,86,1
+SSDI,2025,annual,disabled_workers_oact,awards,all,count,665749.0,post,DIB main,dib.web.txt,86,3
+SSDI,2022-Q4,quarterly,disabled_workers_oact,applications,all,count,411098.0,pre,DIB main,dib.web.txt,88,1
+SSDI,2022-Q4,quarterly,disabled_workers_oact,awards,all,count,129841.0,pre,DIB main,dib.web.txt,88,3
+SSDI,2023-Q1,quarterly,disabled_workers_oact,applications,all,count,473543.0,pre,DIB main,dib.web.txt,89,1
+SSDI,2023-Q1,quarterly,disabled_workers_oact,awards,all,count,139402.0,pre,DIB main,dib.web.txt,89,3
+SSDI,2023-Q2,quarterly,disabled_workers_oact,applications,all,count,487766.0,pre,DIB main,dib.web.txt,90,1
+SSDI,2023-Q2,quarterly,disabled_workers_oact,awards,all,count,140358.0,pre,DIB main,dib.web.txt,90,3
+SSDI,2023-Q3,quarterly,disabled_workers_oact,applications,all,count,487804.0,pre,DIB main,dib.web.txt,91,1
+SSDI,2023-Q3,quarterly,disabled_workers_oact,awards,all,count,142214.0,pre,DIB main,dib.web.txt,91,3
+SSDI,2023-Q4,quarterly,disabled_workers_oact,applications,all,count,455522.0,pre,DIB main,dib.web.txt,92,1
+SSDI,2023-Q4,quarterly,disabled_workers_oact,awards,all,count,139611.0,pre,DIB main,dib.web.txt,92,3
+SSDI,2024-Q1,quarterly,disabled_workers_oact,applications,all,count,495534.0,pre,DIB main,dib.web.txt,93,1
+SSDI,2024-Q1,quarterly,disabled_workers_oact,awards,all,count,147699.0,pre,DIB main,dib.web.txt,93,3
+SSDI,2024-Q2,quarterly,disabled_workers_oact,applications,all,count,512773.0,mixed,DIB main,dib.web.txt,94,1
+SSDI,2024-Q2,quarterly,disabled_workers_oact,awards,all,count,147780.0,mixed,DIB main,dib.web.txt,94,3
+SSDI,2024-Q3,quarterly,disabled_workers_oact,applications,all,count,491904.0,post,DIB main,dib.web.txt,95,1
+SSDI,2024-Q3,quarterly,disabled_workers_oact,awards,all,count,177638.0,post,DIB main,dib.web.txt,95,3
+SSDI,2024-Q4,quarterly,disabled_workers_oact,applications,all,count,436829.0,post,DIB main,dib.web.txt,96,1
+SSDI,2024-Q4,quarterly,disabled_workers_oact,awards,all,count,156754.0,post,DIB main,dib.web.txt,96,3
+SSDI,2025-Q1,quarterly,disabled_workers_oact,applications,all,count,479232.0,post,DIB main,dib.web.txt,97,1
+SSDI,2025-Q1,quarterly,disabled_workers_oact,awards,all,count,160582.0,post,DIB main,dib.web.txt,97,3
+SSDI,2025-Q2,quarterly,disabled_workers_oact,applications,all,count,493005.0,post,DIB main,dib.web.txt,98,1
+SSDI,2025-Q2,quarterly,disabled_workers_oact,awards,all,count,166292.0,post,DIB main,dib.web.txt,98,3
+SSDI,2025-Q3,quarterly,disabled_workers_oact,applications,all,count,494624.0,post,DIB main,dib.web.txt,99,1
+SSDI,2025-Q3,quarterly,disabled_workers_oact,awards,all,count,172350.0,post,DIB main,dib.web.txt,99,3
+SSDI,2025-Q4,quarterly,disabled_workers_oact,applications,all,count,463553.0,post,DIB main,dib.web.txt,100,1
+SSDI,2025-Q4,quarterly,disabled_workers_oact,awards,all,count,166525.0,post,DIB main,dib.web.txt,100,3
+SSDI,2026-Q1,quarterly,disabled_workers_oact,applications,all,count,498499.0,post,DIB main,dib.web.txt,101,1
+SSDI,2026-Q1,quarterly,disabled_workers_oact,awards,all,count,163520.0,post,DIB main,dib.web.txt,101,3
+SSDI,2026-Q2,quarterly,disabled_workers_oact,applications,all,count,524594.0,post,DIB main,dib.web.txt,102,1
+SSDI,2026-Q2,quarterly,disabled_workers_oact,awards,all,count,158128.0,post,DIB main,dib.web.txt,102,3
+SSDI,2026-Q3,quarterly,disabled_workers_oact,applications,all,count,539822.0,post,DIB main,dib.web.txt,103,1
+SSDI,2026-Q3,quarterly,disabled_workers_oact,awards,all,count,176495.0,post,DIB main,dib.web.txt,103,3
+SSDI,2022-01,monthly,disabled_workers_oact,applications,all,count,145416.0,pre,DIB_G1,dib_g1.web.txt,358,1
+SSDI,2022-01,monthly,disabled_workers_oact,awards,all,count,48781.0,pre,DIB_G1,dib_g1.web.txt,358,3
+SSDI,2022-02,monthly,disabled_workers_oact,applications,all,count,142010.0,pre,DIB_G1,dib_g1.web.txt,359,1
+SSDI,2022-02,monthly,disabled_workers_oact,awards,all,count,43290.0,pre,DIB_G1,dib_g1.web.txt,359,3
+SSDI,2022-03,monthly,disabled_workers_oact,applications,all,count,146564.0,pre,DIB_G1,dib_g1.web.txt,360,1
+SSDI,2022-03,monthly,disabled_workers_oact,awards,all,count,47131.0,pre,DIB_G1,dib_g1.web.txt,360,3
+SSDI,2022-04,monthly,disabled_workers_oact,applications,all,count,183987.0,pre,DIB_G1,dib_g1.web.txt,361,1
+SSDI,2022-04,monthly,disabled_workers_oact,awards,all,count,47149.0,pre,DIB_G1,dib_g1.web.txt,361,3
+SSDI,2022-05,monthly,disabled_workers_oact,applications,all,count,145391.0,pre,DIB_G1,dib_g1.web.txt,362,1
+SSDI,2022-05,monthly,disabled_workers_oact,awards,all,count,47409.0,pre,DIB_G1,dib_g1.web.txt,362,3
+SSDI,2022-06,monthly,disabled_workers_oact,applications,all,count,132029.0,pre,DIB_G1,dib_g1.web.txt,363,1
+SSDI,2022-06,monthly,disabled_workers_oact,awards,all,count,41016.0,pre,DIB_G1,dib_g1.web.txt,363,3
+SSDI,2022-07,monthly,disabled_workers_oact,applications,all,count,176351.0,pre,DIB_G1,dib_g1.web.txt,364,1
+SSDI,2022-07,monthly,disabled_workers_oact,awards,all,count,45762.0,pre,DIB_G1,dib_g1.web.txt,364,3
+SSDI,2022-08,monthly,disabled_workers_oact,applications,all,count,146431.0,pre,DIB_G1,dib_g1.web.txt,365,1
+SSDI,2022-08,monthly,disabled_workers_oact,awards,all,count,48268.0,pre,DIB_G1,dib_g1.web.txt,365,3
+SSDI,2022-09,monthly,disabled_workers_oact,applications,all,count,175107.0,pre,DIB_G1,dib_g1.web.txt,366,1
+SSDI,2022-09,monthly,disabled_workers_oact,awards,all,count,44798.0,pre,DIB_G1,dib_g1.web.txt,366,3
+SSDI,2022-10,monthly,disabled_workers_oact,applications,all,count,135566.0,pre,DIB_G1,dib_g1.web.txt,367,1
+SSDI,2022-10,monthly,disabled_workers_oact,awards,all,count,46254.0,pre,DIB_G1,dib_g1.web.txt,367,3
+SSDI,2022-11,monthly,disabled_workers_oact,applications,all,count,122186.0,pre,DIB_G1,dib_g1.web.txt,368,1
+SSDI,2022-11,monthly,disabled_workers_oact,awards,all,count,36915.0,pre,DIB_G1,dib_g1.web.txt,368,3
+SSDI,2022-12,monthly,disabled_workers_oact,applications,all,count,153346.0,pre,DIB_G1,dib_g1.web.txt,369,1
+SSDI,2022-12,monthly,disabled_workers_oact,awards,all,count,46672.0,pre,DIB_G1,dib_g1.web.txt,369,3
+SSDI,2023-01,monthly,disabled_workers_oact,applications,all,count,136231.0,pre,DIB_G1,dib_g1.web.txt,370,1
+SSDI,2023-01,monthly,disabled_workers_oact,awards,all,count,46116.0,pre,DIB_G1,dib_g1.web.txt,370,3
+SSDI,2023-02,monthly,disabled_workers_oact,applications,all,count,148652.0,pre,DIB_G1,dib_g1.web.txt,371,1
+SSDI,2023-02,monthly,disabled_workers_oact,awards,all,count,44345.0,pre,DIB_G1,dib_g1.web.txt,371,3
+SSDI,2023-03,monthly,disabled_workers_oact,applications,all,count,188660.0,pre,DIB_G1,dib_g1.web.txt,372,1
+SSDI,2023-03,monthly,disabled_workers_oact,awards,all,count,48941.0,pre,DIB_G1,dib_g1.web.txt,372,3
+SSDI,2023-04,monthly,disabled_workers_oact,applications,all,count,153402.0,pre,DIB_G1,dib_g1.web.txt,373,1
+SSDI,2023-04,monthly,disabled_workers_oact,awards,all,count,49191.0,pre,DIB_G1,dib_g1.web.txt,373,3
+SSDI,2023-05,monthly,disabled_workers_oact,applications,all,count,155666.0,pre,DIB_G1,dib_g1.web.txt,374,1
+SSDI,2023-05,monthly,disabled_workers_oact,awards,all,count,46680.0,pre,DIB_G1,dib_g1.web.txt,374,3
+SSDI,2023-06,monthly,disabled_workers_oact,applications,all,count,178698.0,pre,DIB_G1,dib_g1.web.txt,375,1
+SSDI,2023-06,monthly,disabled_workers_oact,awards,all,count,44487.0,pre,DIB_G1,dib_g1.web.txt,375,3
+SSDI,2023-07,monthly,disabled_workers_oact,applications,all,count,143374.0,pre,DIB_G1,dib_g1.web.txt,376,1
+SSDI,2023-07,monthly,disabled_workers_oact,awards,all,count,48057.0,pre,DIB_G1,dib_g1.web.txt,376,3
+SSDI,2023-08,monthly,disabled_workers_oact,applications,all,count,156748.0,pre,DIB_G1,dib_g1.web.txt,377,1
+SSDI,2023-08,monthly,disabled_workers_oact,awards,all,count,46717.0,pre,DIB_G1,dib_g1.web.txt,377,3
+SSDI,2023-09,monthly,disabled_workers_oact,applications,all,count,187682.0,pre,DIB_G1,dib_g1.web.txt,378,1
+SSDI,2023-09,monthly,disabled_workers_oact,awards,all,count,47440.0,pre,DIB_G1,dib_g1.web.txt,378,3
+SSDI,2023-10,monthly,disabled_workers_oact,applications,all,count,149349.0,pre,DIB_G1,dib_g1.web.txt,379,1
+SSDI,2023-10,monthly,disabled_workers_oact,awards,all,count,50408.0,pre,DIB_G1,dib_g1.web.txt,379,3
+SSDI,2023-11,monthly,disabled_workers_oact,applications,all,count,134690.0,pre,DIB_G1,dib_g1.web.txt,380,1
+SSDI,2023-11,monthly,disabled_workers_oact,awards,all,count,36989.0,pre,DIB_G1,dib_g1.web.txt,380,3
+SSDI,2023-12,monthly,disabled_workers_oact,applications,all,count,171483.0,pre,DIB_G1,dib_g1.web.txt,381,1
+SSDI,2023-12,monthly,disabled_workers_oact,awards,all,count,52214.0,pre,DIB_G1,dib_g1.web.txt,381,3
+SSDI,2024-01,monthly,disabled_workers_oact,applications,all,count,141323.0,pre,DIB_G1,dib_g1.web.txt,382,1
+SSDI,2024-01,monthly,disabled_workers_oact,awards,all,count,46953.0,pre,DIB_G1,dib_g1.web.txt,382,3
+SSDI,2024-02,monthly,disabled_workers_oact,applications,all,count,154795.0,pre,DIB_G1,dib_g1.web.txt,383,1
+SSDI,2024-02,monthly,disabled_workers_oact,awards,all,count,46813.0,pre,DIB_G1,dib_g1.web.txt,383,3
+SSDI,2024-03,monthly,disabled_workers_oact,applications,all,count,199416.0,pre,DIB_G1,dib_g1.web.txt,384,1
+SSDI,2024-03,monthly,disabled_workers_oact,awards,all,count,53933.0,pre,DIB_G1,dib_g1.web.txt,384,3
+SSDI,2024-04,monthly,disabled_workers_oact,applications,all,count,162809.0,pre,DIB_G1,dib_g1.web.txt,385,1
+SSDI,2024-04,monthly,disabled_workers_oact,awards,all,count,51020.0,pre,DIB_G1,dib_g1.web.txt,385,3
+SSDI,2024-05,monthly,disabled_workers_oact,applications,all,count,192155.0,pre,DIB_G1,dib_g1.web.txt,386,1
+SSDI,2024-05,monthly,disabled_workers_oact,awards,all,count,47579.0,pre,DIB_G1,dib_g1.web.txt,386,3
+SSDI,2024-06,monthly,disabled_workers_oact,applications,all,count,157809.0,mixed,DIB_G1,dib_g1.web.txt,387,1
+SSDI,2024-06,monthly,disabled_workers_oact,awards,all,count,49181.0,mixed,DIB_G1,dib_g1.web.txt,387,3
+SSDI,2024-07,monthly,disabled_workers_oact,applications,all,count,143295.0,post,DIB_G1,dib_g1.web.txt,388,1
+SSDI,2024-07,monthly,disabled_workers_oact,awards,all,count,57082.0,post,DIB_G1,dib_g1.web.txt,388,3
+SSDI,2024-08,monthly,disabled_workers_oact,applications,all,count,200836.0,post,DIB_G1,dib_g1.web.txt,389,1
+SSDI,2024-08,monthly,disabled_workers_oact,awards,all,count,58200.0,post,DIB_G1,dib_g1.web.txt,389,3
+SSDI,2024-09,monthly,disabled_workers_oact,applications,all,count,147773.0,post,DIB_G1,dib_g1.web.txt,390,1
+SSDI,2024-09,monthly,disabled_workers_oact,awards,all,count,62356.0,post,DIB_G1,dib_g1.web.txt,390,3
+SSDI,2024-10,monthly,disabled_workers_oact,applications,all,count,144946.0,post,DIB_G1,dib_g1.web.txt,391,1
+SSDI,2024-10,monthly,disabled_workers_oact,awards,all,count,53278.0,post,DIB_G1,dib_g1.web.txt,391,3
+SSDI,2024-11,monthly,disabled_workers_oact,applications,all,count,167328.0,post,DIB_G1,dib_g1.web.txt,392,1
+SSDI,2024-11,monthly,disabled_workers_oact,awards,all,count,52771.0,post,DIB_G1,dib_g1.web.txt,392,3
+SSDI,2024-12,monthly,disabled_workers_oact,applications,all,count,124555.0,post,DIB_G1,dib_g1.web.txt,393,1
+SSDI,2024-12,monthly,disabled_workers_oact,awards,all,count,50705.0,post,DIB_G1,dib_g1.web.txt,393,3
+SSDI,2025-01,monthly,disabled_workers_oact,applications,all,count,175666.0,post,DIB_G1,dib_g1.web.txt,394,1
+SSDI,2025-01,monthly,disabled_workers_oact,awards,all,count,46405.0,post,DIB_G1,dib_g1.web.txt,394,3
+SSDI,2025-02,monthly,disabled_workers_oact,applications,all,count,149372.0,post,DIB_G1,dib_g1.web.txt,395,1
+SSDI,2025-02,monthly,disabled_workers_oact,awards,all,count,53942.0,post,DIB_G1,dib_g1.web.txt,395,3
+SSDI,2025-03,monthly,disabled_workers_oact,applications,all,count,154194.0,post,DIB_G1,dib_g1.web.txt,396,1
+SSDI,2025-03,monthly,disabled_workers_oact,awards,all,count,60235.0,post,DIB_G1,dib_g1.web.txt,396,3
+SSDI,2025-04,monthly,disabled_workers_oact,applications,all,count,150356.0,post,DIB_G1,dib_g1.web.txt,397,1
+SSDI,2025-04,monthly,disabled_workers_oact,awards,all,count,53771.0,post,DIB_G1,dib_g1.web.txt,397,3
+SSDI,2025-05,monthly,disabled_workers_oact,applications,all,count,191843.0,post,DIB_G1,dib_g1.web.txt,398,1
+SSDI,2025-05,monthly,disabled_workers_oact,awards,all,count,55788.0,post,DIB_G1,dib_g1.web.txt,398,3
+SSDI,2025-06,monthly,disabled_workers_oact,applications,all,count,150806.0,post,DIB_G1,dib_g1.web.txt,399,1
+SSDI,2025-06,monthly,disabled_workers_oact,awards,all,count,56733.0,post,DIB_G1,dib_g1.web.txt,399,3
+SSDI,2025-07,monthly,disabled_workers_oact,applications,all,count,146129.0,post,DIB_G1,dib_g1.web.txt,400,1
+SSDI,2025-07,monthly,disabled_workers_oact,awards,all,count,53172.0,post,DIB_G1,dib_g1.web.txt,400,3
+SSDI,2025-08,monthly,disabled_workers_oact,applications,all,count,194821.0,post,DIB_G1,dib_g1.web.txt,401,1
+SSDI,2025-08,monthly,disabled_workers_oact,awards,all,count,57335.0,post,DIB_G1,dib_g1.web.txt,401,3
+SSDI,2025-09,monthly,disabled_workers_oact,applications,all,count,153674.0,post,DIB_G1,dib_g1.web.txt,402,1
+SSDI,2025-09,monthly,disabled_workers_oact,awards,all,count,61843.0,post,DIB_G1,dib_g1.web.txt,402,3
+SSDI,2025-10,monthly,disabled_workers_oact,applications,all,count,192280.0,post,DIB_G1,dib_g1.web.txt,403,1
+SSDI,2025-10,monthly,disabled_workers_oact,awards,all,count,57501.0,post,DIB_G1,dib_g1.web.txt,403,3
+SSDI,2025-11,monthly,disabled_workers_oact,applications,all,count,137046.0,post,DIB_G1,dib_g1.web.txt,404,1
+SSDI,2025-11,monthly,disabled_workers_oact,awards,all,count,55954.0,post,DIB_G1,dib_g1.web.txt,404,3
+SSDI,2025-12,monthly,disabled_workers_oact,applications,all,count,134227.0,post,DIB_G1,dib_g1.web.txt,405,1
+SSDI,2025-12,monthly,disabled_workers_oact,awards,all,count,53070.0,post,DIB_G1,dib_g1.web.txt,405,3
+SSDI,2026-01,monthly,disabled_workers_oact,applications,all,count,183787.0,post,DIB_G1,dib_g1.web.txt,406,1
+SSDI,2026-01,monthly,disabled_workers_oact,awards,all,count,52869.0,post,DIB_G1,dib_g1.web.txt,406,3
+SSDI,2026-02,monthly,disabled_workers_oact,applications,all,count,154371.0,post,DIB_G1,dib_g1.web.txt,407,1
+SSDI,2026-02,monthly,disabled_workers_oact,awards,all,count,50241.0,post,DIB_G1,dib_g1.web.txt,407,3
+SSDI,2026-03,monthly,disabled_workers_oact,applications,all,count,160341.0,post,DIB_G1,dib_g1.web.txt,408,1
+SSDI,2026-03,monthly,disabled_workers_oact,awards,all,count,60410.0,post,DIB_G1,dib_g1.web.txt,408,3
+SSDI,2026-04,monthly,disabled_workers_oact,applications,all,count,163095.0,post,DIB_G1,dib_g1.web.txt,409,1
+SSDI,2026-04,monthly,disabled_workers_oact,awards,all,count,51313.0,post,DIB_G1,dib_g1.web.txt,409,3
+SSDI,2026-05,monthly,disabled_workers_oact,applications,all,count,200365.0,post,DIB_G1,dib_g1.web.txt,410,1
+SSDI,2026-05,monthly,disabled_workers_oact,awards,all,count,54308.0,post,DIB_G1,dib_g1.web.txt,410,3
+SSDI,2026-06,monthly,disabled_workers_oact,applications,all,count,161134.0,post,DIB_G1,dib_g1.web.txt,411,1
+SSDI,2026-06,monthly,disabled_workers_oact,awards,all,count,52507.0,post,DIB_G1,dib_g1.web.txt,411,3
+SSDI,2026-07,monthly,disabled_workers_oact,applications,all,count,202574.0,post,DIB_G1,dib_g1.web.txt,412,1
+SSDI,2026-07,monthly,disabled_workers_oact,awards,all,count,57953.0,post,DIB_G1,dib_g1.web.txt,412,3
+SSDI,2026-08,monthly,disabled_workers_oact,applications,all,count,171667.0,post,DIB_G1,dib_g1.web.txt,413,1
+SSDI,2026-08,monthly,disabled_workers_oact,awards,all,count,61677.0,post,DIB_G1,dib_g1.web.txt,413,3
+SSDI,2026-09,monthly,disabled_workers_oact,applications,all,count,165581.0,post,DIB_G1,dib_g1.web.txt,414,1
+SSDI,2026-09,monthly,disabled_workers_oact,awards,all,count,56865.0,post,DIB_G1,dib_g1.web.txt,414,3
+SSDI,2026-10,monthly,disabled_workers_oact,applications,all,count,208439.0,post,DIB_G1,dib_g1.web.txt,415,1
+SSDI,2026-10,monthly,disabled_workers_oact,awards,all,count,55816.0,post,DIB_G1,dib_g1.web.txt,415,3
+SSI,2022,annual,blind_disabled,applications,0-17,count,293000.0,pre,IV.B1,ssi_stock.web.txt,110,1
+SSI,2022,annual,blind_disabled,applications,18-34,count,270000.0,pre,IV.B1,ssi_stock.web.txt,110,2
+SSI,2022,annual,blind_disabled,applications,35-49,count,278000.0,pre,IV.B1,ssi_stock.web.txt,110,3
+SSI,2022,annual,blind_disabled,applications,50-64,count,380000.0,pre,IV.B1,ssi_stock.web.txt,110,4
+SSI,2022,annual,blind_disabled,applications,65-74,count,5000.0,pre,IV.B1,ssi_stock.web.txt,110,5
+SSI,2022,annual,blind_disabled,applications,75+,count,1000.0,pre,IV.B1,ssi_stock.web.txt,110,6
+SSI,2022,annual,blind_disabled,applications,all,count,1226000.0,pre,IV.B1,ssi_stock.web.txt,110,9
+SSI,2023,annual,blind_disabled,applications,0-17,count,344000.0,pre,IV.B1,ssi_stock.web.txt,111,1
+SSI,2023,annual,blind_disabled,applications,18-34,count,299000.0,pre,IV.B1,ssi_stock.web.txt,111,2
+SSI,2023,annual,blind_disabled,applications,35-49,count,298000.0,pre,IV.B1,ssi_stock.web.txt,111,3
+SSI,2023,annual,blind_disabled,applications,50-64,count,400000.0,pre,IV.B1,ssi_stock.web.txt,111,4
+SSI,2023,annual,blind_disabled,applications,65-74,count,5000.0,pre,IV.B1,ssi_stock.web.txt,111,5
+SSI,2023,annual,blind_disabled,applications,75+,count,1000.0,pre,IV.B1,ssi_stock.web.txt,111,6
+SSI,2023,annual,blind_disabled,applications,all,count,1346000.0,pre,IV.B1,ssi_stock.web.txt,111,9
+SSI,2024,annual,blind_disabled,applications,0-17,count,348000.0,mixed,IV.B1,ssi_stock.web.txt,112,1
+SSI,2024,annual,blind_disabled,applications,18-34,count,312000.0,mixed,IV.B1,ssi_stock.web.txt,112,2
+SSI,2024,annual,blind_disabled,applications,35-49,count,312000.0,mixed,IV.B1,ssi_stock.web.txt,112,3
+SSI,2024,annual,blind_disabled,applications,50-64,count,405000.0,mixed,IV.B1,ssi_stock.web.txt,112,4
+SSI,2024,annual,blind_disabled,applications,65-74,count,6000.0,mixed,IV.B1,ssi_stock.web.txt,112,5
+SSI,2024,annual,blind_disabled,applications,all,count,1383000.0,mixed,IV.B1,ssi_stock.web.txt,112,9
+SSI,2025,annual,blind_disabled,applications,0-17,count,306000.0,post,IV.B1,ssi_stock.web.txt,113,1
+SSI,2025,annual,blind_disabled,applications,18-34,count,289000.0,post,IV.B1,ssi_stock.web.txt,113,2
+SSI,2025,annual,blind_disabled,applications,35-49,count,303000.0,post,IV.B1,ssi_stock.web.txt,113,3
+SSI,2025,annual,blind_disabled,applications,50-64,count,400000.0,post,IV.B1,ssi_stock.web.txt,113,4
+SSI,2025,annual,blind_disabled,applications,65-74,count,6000.0,post,IV.B1,ssi_stock.web.txt,113,5
+SSI,2025,annual,blind_disabled,applications,all,count,1305000.0,post,IV.B1,ssi_stock.web.txt,113,9
+SSI,2022,annual,all_eligibility,applications,all,count,1540279.0,pre,57,ssi_app.web.txt,68,1
+SSI,2022,annual,all_eligibility,applications,under18,count,319506.0,pre,57,ssi_app.web.txt,68,2
+SSI,2022,annual,all_eligibility,applications,18-64,count,993734.0,pre,57,ssi_app.web.txt,68,4
+SSI,2022,annual,all_eligibility,applications,65+,count,227039.0,pre,57,ssi_app.web.txt,68,6
+SSI,2023,annual,all_eligibility,applications,all,count,1686875.0,pre,57,ssi_app.web.txt,69,1
+SSI,2023,annual,all_eligibility,applications,under18,count,381957.0,pre,57,ssi_app.web.txt,69,2
+SSI,2023,annual,all_eligibility,applications,18-64,count,1083276.0,pre,57,ssi_app.web.txt,69,4
+SSI,2023,annual,all_eligibility,applications,65+,count,221642.0,pre,57,ssi_app.web.txt,69,6
+SSI,2024,annual,all_eligibility,applications,all,count,1732766.0,mixed,57,ssi_app.web.txt,70,1
+SSI,2024,annual,all_eligibility,applications,under18,count,386758.0,mixed,57,ssi_app.web.txt,70,2
+SSI,2024,annual,all_eligibility,applications,18-64,count,1121617.0,mixed,57,ssi_app.web.txt,70,4
+SSI,2024,annual,all_eligibility,applications,65+,count,224391.0,mixed,57,ssi_app.web.txt,70,6
+SSI,2025,annual,all_eligibility,applications,all,count,1570802.0,post,57,ssi_app.web.txt,71,1
+SSI,2025,annual,all_eligibility,applications,under18,count,331084.0,post,57,ssi_app.web.txt,71,2
+SSI,2025,annual,all_eligibility,applications,18-64,count,1049427.0,post,57,ssi_app.web.txt,71,4
+SSI,2025,annual,all_eligibility,applications,65+,count,190291.0,post,57,ssi_app.web.txt,71,6
+SSI,2022,annual,all_eligibility,awards,all,count,516641.0,pre,63,ssi_awards.web.txt,67,1
+SSI,2022,annual,all_eligibility,awards,under18,count,109872.0,pre,63,ssi_awards.web.txt,67,2
+SSI,2022,annual,all_eligibility,awards,18-64,count,285697.0,pre,63,ssi_awards.web.txt,67,4
+SSI,2022,annual,all_eligibility,awards,65+,count,121072.0,pre,63,ssi_awards.web.txt,67,6
+SSI,2023,annual,all_eligibility,awards,all,count,562658.0,pre,63,ssi_awards.web.txt,68,1
+SSI,2023,annual,all_eligibility,awards,under18,count,138667.0,pre,63,ssi_awards.web.txt,68,2
+SSI,2023,annual,all_eligibility,awards,18-64,count,300075.0,pre,63,ssi_awards.web.txt,68,4
+SSI,2023,annual,all_eligibility,awards,65+,count,123916.0,pre,63,ssi_awards.web.txt,68,6
+SSI,2024,annual,all_eligibility,awards,all,count,651500.0,mixed,63,ssi_awards.web.txt,69,1
+SSI,2024,annual,all_eligibility,awards,under18,count,163466.0,mixed,63,ssi_awards.web.txt,69,2
+SSI,2024,annual,all_eligibility,awards,18-64,count,359360.0,mixed,63,ssi_awards.web.txt,69,4
+SSI,2024,annual,all_eligibility,awards,65+,count,128674.0,mixed,63,ssi_awards.web.txt,69,6
+SSI,2025,annual,all_eligibility,awards,all,count,662520.0,post,63,ssi_awards.web.txt,70,1
+SSI,2025,annual,all_eligibility,awards,under18,count,169430.0,post,63,ssi_awards.web.txt,70,2
+SSI,2025,annual,all_eligibility,awards,18-64,count,381492.0,post,63,ssi_awards.web.txt,70,4
+SSI,2025,annual,all_eligibility,awards,65+,count,111598.0,post,63,ssi_awards.web.txt,70,6
+SSDI,2022,annual,disabled_workers_asr,awards,all,count,509272.0,pre,39,ssdi_age.web.txt,42,1
+SSDI,2022,annual,disabled_workers_asr,awards_age_share,under_30,percent,5.5,pre,39,ssdi_age.web.txt,42,3
+SSDI,2022,annual,disabled_workers_asr,awards_age_share,30-34,percent,3.4,pre,39,ssdi_age.web.txt,42,4
+SSDI,2022,annual,disabled_workers_asr,awards_age_share,35-39,percent,4.3,pre,39,ssdi_age.web.txt,42,5
+SSDI,2022,annual,disabled_workers_asr,awards_age_share,40-44,percent,5.8,pre,39,ssdi_age.web.txt,42,6
+SSDI,2022,annual,disabled_workers_asr,awards_age_share,45-49,percent,7.7,pre,39,ssdi_age.web.txt,42,7
+SSDI,2022,annual,disabled_workers_asr,awards_age_share,50-54,percent,17.1,pre,39,ssdi_age.web.txt,42,8
+SSDI,2022,annual,disabled_workers_asr,awards_age_share,55-59,percent,29.1,pre,39,ssdi_age.web.txt,42,9
+SSDI,2022,annual,disabled_workers_asr,awards_age_share,60-61,percent,12.8,pre,39,ssdi_age.web.txt,42,10
+SSDI,2022,annual,disabled_workers_asr,awards_age_share,62-FRA,percent,14.4,pre,39,ssdi_age.web.txt,42,11
+SSDI,2023,annual,disabled_workers_asr,awards,all,count,523834.0,pre,39,ssdi_age.web.txt,43,1
+SSDI,2023,annual,disabled_workers_asr,awards_age_share,under_30,percent,6.1,pre,39,ssdi_age.web.txt,43,3
+SSDI,2023,annual,disabled_workers_asr,awards_age_share,30-34,percent,3.6,pre,39,ssdi_age.web.txt,43,4
+SSDI,2023,annual,disabled_workers_asr,awards_age_share,35-39,percent,4.5,pre,39,ssdi_age.web.txt,43,5
+SSDI,2023,annual,disabled_workers_asr,awards_age_share,40-44,percent,6.0,pre,39,ssdi_age.web.txt,43,6
+SSDI,2023,annual,disabled_workers_asr,awards_age_share,45-49,percent,7.5,pre,39,ssdi_age.web.txt,43,7
+SSDI,2023,annual,disabled_workers_asr,awards_age_share,50-54,percent,16.7,pre,39,ssdi_age.web.txt,43,8
+SSDI,2023,annual,disabled_workers_asr,awards_age_share,55-59,percent,28.3,pre,39,ssdi_age.web.txt,43,9
+SSDI,2023,annual,disabled_workers_asr,awards_age_share,60-61,percent,12.8,pre,39,ssdi_age.web.txt,43,10
+SSDI,2023,annual,disabled_workers_asr,awards_age_share,62-FRA,percent,14.6,pre,39,ssdi_age.web.txt,43,11
+SSDI,2024,annual,disabled_workers_asr,awards,all,count,594749.0,mixed,39,ssdi_age.web.txt,44,1
+SSDI,2024,annual,disabled_workers_asr,awards_age_share,under_30,percent,6.9,mixed,39,ssdi_age.web.txt,44,3
+SSDI,2024,annual,disabled_workers_asr,awards_age_share,30-34,percent,3.6,mixed,39,ssdi_age.web.txt,44,4
+SSDI,2024,annual,disabled_workers_asr,awards_age_share,35-39,percent,4.5,mixed,39,ssdi_age.web.txt,44,5
+SSDI,2024,annual,disabled_workers_asr,awards_age_share,40-44,percent,6.0,mixed,39,ssdi_age.web.txt,44,6
+SSDI,2024,annual,disabled_workers_asr,awards_age_share,45-49,percent,7.4,mixed,39,ssdi_age.web.txt,44,7
+SSDI,2024,annual,disabled_workers_asr,awards_age_share,50-54,percent,16.2,mixed,39,ssdi_age.web.txt,44,8
+SSDI,2024,annual,disabled_workers_asr,awards_age_share,55-59,percent,28.0,mixed,39,ssdi_age.web.txt,44,9
+SSDI,2024,annual,disabled_workers_asr,awards_age_share,60-61,percent,12.6,mixed,39,ssdi_age.web.txt,44,10
+SSDI,2024,annual,disabled_workers_asr,awards_age_share,62-FRA,percent,14.8,mixed,39,ssdi_age.web.txt,44,11
+SSDI,2025,annual,disabled_workers_asr,awards,all,count,633307.0,post,39,ssdi_age.web.txt,45,1
+SSDI,2025,annual,disabled_workers_asr,awards_age_share,under_30,percent,6.4,post,39,ssdi_age.web.txt,45,3
+SSDI,2025,annual,disabled_workers_asr,awards_age_share,30-34,percent,3.6,post,39,ssdi_age.web.txt,45,4
+SSDI,2025,annual,disabled_workers_asr,awards_age_share,35-39,percent,4.5,post,39,ssdi_age.web.txt,45,5
+SSDI,2025,annual,disabled_workers_asr,awards_age_share,40-44,percent,5.9,post,39,ssdi_age.web.txt,45,6
+SSDI,2025,annual,disabled_workers_asr,awards_age_share,45-49,percent,7.1,post,39,ssdi_age.web.txt,45,7
+SSDI,2025,annual,disabled_workers_asr,awards_age_share,50-54,percent,15.6,post,39,ssdi_age.web.txt,45,8
+SSDI,2025,annual,disabled_workers_asr,awards_age_share,55-59,percent,28.4,post,39,ssdi_age.web.txt,45,9
+SSDI,2025,annual,disabled_workers_asr,awards_age_share,60-61,percent,12.9,post,39,ssdi_age.web.txt,45,10
+SSDI,2025,annual,disabled_workers_asr,awards_age_share,62-FRA,percent,15.8,post,39,ssdi_age.web.txt,45,11
+SSDI,2022,annual,disabled_workers_asr,awards_age,all,count,509272.0,pre,40,ssdi_age_exact_table40.web.txt,220,1
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/congenital,count,920.0,pre,40,ssdi_age_exact_table40.web.txt,220,2
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/endocrine,count,10477.0,pre,40,ssdi_age_exact_table40.web.txt,220,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/infectious,count,4423.0,pre,40,ssdi_age_exact_table40.web.txt,220,4
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/injuries,count,18342.0,pre,40,ssdi_age_exact_table40.web.txt,220,5
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/mental,count,61128.0,pre,40,ssdi_age_exact_table40.web.txt,220,6
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/intellectual,count,4905.0,pre,40,ssdi_age_exact_table40.web.txt,220,7
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/mental_other,count,56223.0,pre,40,ssdi_age_exact_table40.web.txt,220,8
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/neoplasms,count,69051.0,pre,40,ssdi_age_exact_table40.web.txt,220,9
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/blood,count,1492.0,pre,40,ssdi_age_exact_table40.web.txt,220,10
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/circulatory,count,55851.0,pre,40,ssdi_age_exact_table40.web.txt,220,11
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/digestive,count,11619.0,pre,40,ssdi_age_exact_table40.web.txt,220,12
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/genitourinary,count,19736.0,pre,40,ssdi_age_exact_table40.web.txt,220,13
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/musculoskeletal,count,175354.0,pre,40,ssdi_age_exact_table40.web.txt,220,14
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/nervous_senses,count,48354.0,pre,40,ssdi_age_exact_table40.web.txt,220,15
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/respiratory,count,24390.0,pre,40,ssdi_age_exact_table40.web.txt,220,16
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/skin,count,1174.0,pre,40,ssdi_age_exact_table40.web.txt,220,17
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/other,count,757.0,pre,40,ssdi_age_exact_table40.web.txt,220,18
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,all/unknown,count,6204.0,pre,40,ssdi_age_exact_table40.web.txt,220,19
+SSDI,2023,annual,disabled_workers_asr,awards_age,all,count,523834.0,pre,40,ssdi_age_exact_table40.web.txt,221,1
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/congenital,count,1000.0,pre,40,ssdi_age_exact_table40.web.txt,221,2
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/endocrine,count,10055.0,pre,40,ssdi_age_exact_table40.web.txt,221,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/infectious,count,4282.0,pre,40,ssdi_age_exact_table40.web.txt,221,4
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/injuries,count,19755.0,pre,40,ssdi_age_exact_table40.web.txt,221,5
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/mental,count,66618.0,pre,40,ssdi_age_exact_table40.web.txt,221,6
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/intellectual,count,6045.0,pre,40,ssdi_age_exact_table40.web.txt,221,7
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/mental_other,count,60573.0,pre,40,ssdi_age_exact_table40.web.txt,221,8
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/neoplasms,count,71319.0,pre,40,ssdi_age_exact_table40.web.txt,221,9
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/blood,count,1542.0,pre,40,ssdi_age_exact_table40.web.txt,221,10
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/circulatory,count,57066.0,pre,40,ssdi_age_exact_table40.web.txt,221,11
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/digestive,count,11884.0,pre,40,ssdi_age_exact_table40.web.txt,221,12
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/genitourinary,count,20691.0,pre,40,ssdi_age_exact_table40.web.txt,221,13
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/musculoskeletal,count,177992.0,pre,40,ssdi_age_exact_table40.web.txt,221,14
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/nervous_senses,count,50936.0,pre,40,ssdi_age_exact_table40.web.txt,221,15
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/respiratory,count,22434.0,pre,40,ssdi_age_exact_table40.web.txt,221,16
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/skin,count,1128.0,pre,40,ssdi_age_exact_table40.web.txt,221,17
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/other,count,567.0,pre,40,ssdi_age_exact_table40.web.txt,221,18
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,all/unknown,count,6565.0,pre,40,ssdi_age_exact_table40.web.txt,221,19
+SSDI,2024,annual,disabled_workers_asr,awards_age,all,count,594749.0,mixed,40,ssdi_age_exact_table40.web.txt,222,1
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/congenital,count,1244.0,mixed,40,ssdi_age_exact_table40.web.txt,222,2
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/endocrine,count,11690.0,mixed,40,ssdi_age_exact_table40.web.txt,222,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/infectious,count,3371.0,mixed,40,ssdi_age_exact_table40.web.txt,222,4
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/injuries,count,22680.0,mixed,40,ssdi_age_exact_table40.web.txt,222,5
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/mental,count,79999.0,mixed,40,ssdi_age_exact_table40.web.txt,222,6
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/intellectual,count,9580.0,mixed,40,ssdi_age_exact_table40.web.txt,222,7
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/mental_other,count,70419.0,mixed,40,ssdi_age_exact_table40.web.txt,222,8
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/neoplasms,count,73887.0,mixed,40,ssdi_age_exact_table40.web.txt,222,9
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/blood,count,1903.0,mixed,40,ssdi_age_exact_table40.web.txt,222,10
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/circulatory,count,64089.0,mixed,40,ssdi_age_exact_table40.web.txt,222,11
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/digestive,count,13508.0,mixed,40,ssdi_age_exact_table40.web.txt,222,12
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/genitourinary,count,22504.0,mixed,40,ssdi_age_exact_table40.web.txt,222,13
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/musculoskeletal,count,209666.0,mixed,40,ssdi_age_exact_table40.web.txt,222,14
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/nervous_senses,count,56936.0,mixed,40,ssdi_age_exact_table40.web.txt,222,15
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/respiratory,count,22895.0,mixed,40,ssdi_age_exact_table40.web.txt,222,16
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/skin,count,979.0,mixed,40,ssdi_age_exact_table40.web.txt,222,17
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/other,count,576.0,mixed,40,ssdi_age_exact_table40.web.txt,222,18
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,all/unknown,count,8822.0,mixed,40,ssdi_age_exact_table40.web.txt,222,19
+SSDI,2025,annual,disabled_workers_asr,awards_age,all,count,633307.0,post,40,ssdi_age_exact_table40.web.txt,223,1
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/congenital,count,1144.0,post,40,ssdi_age_exact_table40.web.txt,223,2
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/endocrine,count,12660.0,post,40,ssdi_age_exact_table40.web.txt,223,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/infectious,count,3427.0,post,40,ssdi_age_exact_table40.web.txt,223,4
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/injuries,count,23986.0,post,40,ssdi_age_exact_table40.web.txt,223,5
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/mental,count,80554.0,post,40,ssdi_age_exact_table40.web.txt,223,6
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/intellectual,count,9242.0,post,40,ssdi_age_exact_table40.web.txt,223,7
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/mental_other,count,71312.0,post,40,ssdi_age_exact_table40.web.txt,223,8
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/neoplasms,count,74092.0,post,40,ssdi_age_exact_table40.web.txt,223,9
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/blood,count,1920.0,post,40,ssdi_age_exact_table40.web.txt,223,10
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/circulatory,count,71637.0,post,40,ssdi_age_exact_table40.web.txt,223,11
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/digestive,count,14091.0,post,40,ssdi_age_exact_table40.web.txt,223,12
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/genitourinary,count,22813.0,post,40,ssdi_age_exact_table40.web.txt,223,13
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/musculoskeletal,count,230519.0,post,40,ssdi_age_exact_table40.web.txt,223,14
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/nervous_senses,count,60925.0,post,40,ssdi_age_exact_table40.web.txt,223,15
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/respiratory,count,22856.0,post,40,ssdi_age_exact_table40.web.txt,223,16
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/skin,count,948.0,post,40,ssdi_age_exact_table40.web.txt,223,17
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/other,count,643.0,post,40,ssdi_age_exact_table40.web.txt,223,18
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,all/unknown,count,11092.0,post,40,ssdi_age_exact_table40.web.txt,223,19
+SSDI,2022,annual,disabled_workers_asr,awards_age,under50,count,135493.0,pre,41,ssdi_age_exact_young.web.txt,344,1
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/congenital,count,545.0,pre,41,ssdi_age_exact_young.web.txt,344,2
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/endocrine,count,2850.0,pre,41,ssdi_age_exact_young.web.txt,344,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/infectious,count,1671.0,pre,41,ssdi_age_exact_young.web.txt,344,4
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/injuries,count,5967.0,pre,41,ssdi_age_exact_young.web.txt,344,5
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/mental,count,36094.0,pre,41,ssdi_age_exact_young.web.txt,344,6
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/intellectual,count,4513.0,pre,41,ssdi_age_exact_young.web.txt,344,7
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/mental_other,count,31581.0,pre,41,ssdi_age_exact_young.web.txt,344,8
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/neoplasms,count,16540.0,pre,41,ssdi_age_exact_young.web.txt,344,9
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/blood,count,705.0,pre,41,ssdi_age_exact_young.web.txt,344,10
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/circulatory,count,10028.0,pre,41,ssdi_age_exact_young.web.txt,344,11
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/digestive,count,4238.0,pre,41,ssdi_age_exact_young.web.txt,344,12
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/genitourinary,count,8157.0,pre,41,ssdi_age_exact_young.web.txt,344,13
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/musculoskeletal,count,24252.0,pre,41,ssdi_age_exact_young.web.txt,344,14
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/nervous_senses,count,17545.0,pre,41,ssdi_age_exact_young.web.txt,344,15
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/respiratory,count,3333.0,pre,41,ssdi_age_exact_young.web.txt,344,16
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/skin,count,625.0,pre,41,ssdi_age_exact_young.web.txt,344,17
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/other,count,285.0,pre,41,ssdi_age_exact_young.web.txt,344,18
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,under50/unknown,count,2658.0,pre,41,ssdi_age_exact_young.web.txt,344,19
+SSDI,2023,annual,disabled_workers_asr,awards_age,under50,count,144818.0,pre,41,ssdi_age_exact_young.web.txt,345,1
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/congenital,count,617.0,pre,41,ssdi_age_exact_young.web.txt,345,2
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/endocrine,count,2837.0,pre,41,ssdi_age_exact_young.web.txt,345,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/infectious,count,1783.0,pre,41,ssdi_age_exact_young.web.txt,345,4
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/injuries,count,6493.0,pre,41,ssdi_age_exact_young.web.txt,345,5
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/mental,count,40811.0,pre,41,ssdi_age_exact_young.web.txt,345,6
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/intellectual,count,5635.0,pre,41,ssdi_age_exact_young.web.txt,345,7
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/mental_other,count,35176.0,pre,41,ssdi_age_exact_young.web.txt,345,8
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/neoplasms,count,17377.0,pre,41,ssdi_age_exact_young.web.txt,345,9
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/blood,count,762.0,pre,41,ssdi_age_exact_young.web.txt,345,10
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/circulatory,count,10430.0,pre,41,ssdi_age_exact_young.web.txt,345,11
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/digestive,count,4507.0,pre,41,ssdi_age_exact_young.web.txt,345,12
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/genitourinary,count,8498.0,pre,41,ssdi_age_exact_young.web.txt,345,13
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/musculoskeletal,count,24952.0,pre,41,ssdi_age_exact_young.web.txt,345,14
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/nervous_senses,count,18998.0,pre,41,ssdi_age_exact_young.web.txt,345,15
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/respiratory,count,3257.0,pre,41,ssdi_age_exact_young.web.txt,345,16
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/skin,count,608.0,pre,41,ssdi_age_exact_young.web.txt,345,17
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/other,count,202.0,pre,41,ssdi_age_exact_young.web.txt,345,18
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,under50/unknown,count,2686.0,pre,41,ssdi_age_exact_young.web.txt,345,19
+SSDI,2024,annual,disabled_workers_asr,awards_age,under50,count,168982.0,mixed,41,ssdi_age_exact_young.web.txt,346,1
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/congenital,count,775.0,mixed,41,ssdi_age_exact_young.web.txt,346,2
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/endocrine,count,3183.0,mixed,41,ssdi_age_exact_young.web.txt,346,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/infectious,count,1422.0,mixed,41,ssdi_age_exact_young.web.txt,346,4
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/injuries,count,7370.0,mixed,41,ssdi_age_exact_young.web.txt,346,5
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/mental,count,52095.0,mixed,41,ssdi_age_exact_young.web.txt,346,6
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/intellectual,count,9013.0,mixed,41,ssdi_age_exact_young.web.txt,346,7
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/mental_other,count,43082.0,mixed,41,ssdi_age_exact_young.web.txt,346,8
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/neoplasms,count,18252.0,mixed,41,ssdi_age_exact_young.web.txt,346,9
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/blood,count,985.0,mixed,41,ssdi_age_exact_young.web.txt,346,10
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/circulatory,count,11553.0,mixed,41,ssdi_age_exact_young.web.txt,346,11
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/digestive,count,5175.0,mixed,41,ssdi_age_exact_young.web.txt,346,12
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/genitourinary,count,9413.0,mixed,41,ssdi_age_exact_young.web.txt,346,13
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/musculoskeletal,count,29515.0,mixed,41,ssdi_age_exact_young.web.txt,346,14
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/nervous_senses,count,21550.0,mixed,41,ssdi_age_exact_young.web.txt,346,15
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/respiratory,count,3380.0,mixed,41,ssdi_age_exact_young.web.txt,346,16
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/skin,count,466.0,mixed,41,ssdi_age_exact_young.web.txt,346,17
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/other,count,230.0,mixed,41,ssdi_age_exact_young.web.txt,346,18
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,under50/unknown,count,3618.0,mixed,41,ssdi_age_exact_young.web.txt,346,19
+SSDI,2025,annual,disabled_workers_asr,awards_age,under50,count,173444.0,post,41,ssdi_age_exact_young.web.txt,347,1
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/congenital,count,771.0,post,41,ssdi_age_exact_young.web.txt,347,2
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/endocrine,count,3203.0,post,41,ssdi_age_exact_young.web.txt,347,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/infectious,count,1456.0,post,41,ssdi_age_exact_young.web.txt,347,4
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/injuries,count,7467.0,post,41,ssdi_age_exact_young.web.txt,347,5
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/mental,count,51848.0,post,41,ssdi_age_exact_young.web.txt,347,6
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/intellectual,count,8670.0,post,41,ssdi_age_exact_young.web.txt,347,7
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/mental_other,count,43178.0,post,41,ssdi_age_exact_young.web.txt,347,8
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/neoplasms,count,18438.0,post,41,ssdi_age_exact_young.web.txt,347,9
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/blood,count,1062.0,post,41,ssdi_age_exact_young.web.txt,347,10
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/circulatory,count,12158.0,post,41,ssdi_age_exact_young.web.txt,347,11
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/digestive,count,5542.0,post,41,ssdi_age_exact_young.web.txt,347,12
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/genitourinary,count,9598.0,post,41,ssdi_age_exact_young.web.txt,347,13
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/musculoskeletal,count,30365.0,post,41,ssdi_age_exact_young.web.txt,347,14
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/nervous_senses,count,22688.0,post,41,ssdi_age_exact_young.web.txt,347,15
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/respiratory,count,3353.0,post,41,ssdi_age_exact_young.web.txt,347,16
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/skin,count,456.0,post,41,ssdi_age_exact_young.web.txt,347,17
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/other,count,255.0,post,41,ssdi_age_exact_young.web.txt,347,18
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,under50/unknown,count,4784.0,post,41,ssdi_age_exact_young.web.txt,347,19
+SSDI,2022,annual,disabled_workers_asr,awards_age,50plus,count,373779.0,pre,42,ssdi_age_exact_old.web.txt,455,1
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/congenital,count,375.0,pre,42,ssdi_age_exact_old.web.txt,455,2
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/endocrine,count,7627.0,pre,42,ssdi_age_exact_old.web.txt,455,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/infectious,count,2752.0,pre,42,ssdi_age_exact_old.web.txt,455,4
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/injuries,count,12375.0,pre,42,ssdi_age_exact_old.web.txt,455,5
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/mental,count,25034.0,pre,42,ssdi_age_exact_old.web.txt,455,6
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/intellectual,count,392.0,pre,42,ssdi_age_exact_old.web.txt,455,7
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/mental_other,count,24642.0,pre,42,ssdi_age_exact_old.web.txt,455,8
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/neoplasms,count,52511.0,pre,42,ssdi_age_exact_old.web.txt,455,9
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/blood,count,787.0,pre,42,ssdi_age_exact_old.web.txt,455,10
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/circulatory,count,45823.0,pre,42,ssdi_age_exact_old.web.txt,455,11
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/digestive,count,7381.0,pre,42,ssdi_age_exact_old.web.txt,455,12
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/genitourinary,count,11579.0,pre,42,ssdi_age_exact_old.web.txt,455,13
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/musculoskeletal,count,151102.0,pre,42,ssdi_age_exact_old.web.txt,455,14
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/nervous_senses,count,30809.0,pre,42,ssdi_age_exact_old.web.txt,455,15
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/respiratory,count,21057.0,pre,42,ssdi_age_exact_old.web.txt,455,16
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/skin,count,549.0,pre,42,ssdi_age_exact_old.web.txt,455,17
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/other,count,472.0,pre,42,ssdi_age_exact_old.web.txt,455,18
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/unknown,count,3546.0,pre,42,ssdi_age_exact_old.web.txt,455,19
+SSDI,2023,annual,disabled_workers_asr,awards_age,50plus,count,379016.0,pre,42,ssdi_age_exact_old.web.txt,456,1
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/congenital,count,383.0,pre,42,ssdi_age_exact_old.web.txt,456,2
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/endocrine,count,7218.0,pre,42,ssdi_age_exact_old.web.txt,456,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/infectious,count,2499.0,pre,42,ssdi_age_exact_old.web.txt,456,4
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/injuries,count,13262.0,pre,42,ssdi_age_exact_old.web.txt,456,5
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/mental,count,25807.0,pre,42,ssdi_age_exact_old.web.txt,456,6
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/intellectual,count,410.0,pre,42,ssdi_age_exact_old.web.txt,456,7
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/mental_other,count,25397.0,pre,42,ssdi_age_exact_old.web.txt,456,8
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/neoplasms,count,53942.0,pre,42,ssdi_age_exact_old.web.txt,456,9
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/blood,count,780.0,pre,42,ssdi_age_exact_old.web.txt,456,10
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/circulatory,count,46636.0,pre,42,ssdi_age_exact_old.web.txt,456,11
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/digestive,count,7377.0,pre,42,ssdi_age_exact_old.web.txt,456,12
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/genitourinary,count,12193.0,pre,42,ssdi_age_exact_old.web.txt,456,13
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/musculoskeletal,count,153040.0,pre,42,ssdi_age_exact_old.web.txt,456,14
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/nervous_senses,count,31938.0,pre,42,ssdi_age_exact_old.web.txt,456,15
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/respiratory,count,19177.0,pre,42,ssdi_age_exact_old.web.txt,456,16
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/skin,count,520.0,pre,42,ssdi_age_exact_old.web.txt,456,17
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/other,count,365.0,pre,42,ssdi_age_exact_old.web.txt,456,18
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/unknown,count,3879.0,pre,42,ssdi_age_exact_old.web.txt,456,19
+SSDI,2024,annual,disabled_workers_asr,awards_age,50plus,count,425767.0,mixed,42,ssdi_age_exact_old.web.txt,457,1
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/congenital,count,469.0,mixed,42,ssdi_age_exact_old.web.txt,457,2
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/endocrine,count,8507.0,mixed,42,ssdi_age_exact_old.web.txt,457,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/infectious,count,1949.0,mixed,42,ssdi_age_exact_old.web.txt,457,4
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/injuries,count,15310.0,mixed,42,ssdi_age_exact_old.web.txt,457,5
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/mental,count,27904.0,mixed,42,ssdi_age_exact_old.web.txt,457,6
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/intellectual,count,567.0,mixed,42,ssdi_age_exact_old.web.txt,457,7
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/mental_other,count,27337.0,mixed,42,ssdi_age_exact_old.web.txt,457,8
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/neoplasms,count,55635.0,mixed,42,ssdi_age_exact_old.web.txt,457,9
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/blood,count,918.0,mixed,42,ssdi_age_exact_old.web.txt,457,10
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/circulatory,count,52536.0,mixed,42,ssdi_age_exact_old.web.txt,457,11
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/digestive,count,8333.0,mixed,42,ssdi_age_exact_old.web.txt,457,12
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/genitourinary,count,13091.0,mixed,42,ssdi_age_exact_old.web.txt,457,13
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/musculoskeletal,count,180151.0,mixed,42,ssdi_age_exact_old.web.txt,457,14
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/nervous_senses,count,35386.0,mixed,42,ssdi_age_exact_old.web.txt,457,15
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/respiratory,count,19515.0,mixed,42,ssdi_age_exact_old.web.txt,457,16
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/skin,count,513.0,mixed,42,ssdi_age_exact_old.web.txt,457,17
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/other,count,346.0,mixed,42,ssdi_age_exact_old.web.txt,457,18
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/unknown,count,5204.0,mixed,42,ssdi_age_exact_old.web.txt,457,19
+SSDI,2025,annual,disabled_workers_asr,awards_age,50plus,count,459863.0,post,42,ssdi_age_exact_old.web.txt,458,1
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/congenital,count,373.0,post,42,ssdi_age_exact_old.web.txt,458,2
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/endocrine,count,9457.0,post,42,ssdi_age_exact_old.web.txt,458,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/infectious,count,1971.0,post,42,ssdi_age_exact_old.web.txt,458,4
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/injuries,count,16519.0,post,42,ssdi_age_exact_old.web.txt,458,5
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/mental,count,28706.0,post,42,ssdi_age_exact_old.web.txt,458,6
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/intellectual,count,572.0,post,42,ssdi_age_exact_old.web.txt,458,7
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/mental_other,count,28134.0,post,42,ssdi_age_exact_old.web.txt,458,8
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/neoplasms,count,55654.0,post,42,ssdi_age_exact_old.web.txt,458,9
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/blood,count,858.0,post,42,ssdi_age_exact_old.web.txt,458,10
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/circulatory,count,59479.0,post,42,ssdi_age_exact_old.web.txt,458,11
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/digestive,count,8549.0,post,42,ssdi_age_exact_old.web.txt,458,12
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/genitourinary,count,13215.0,post,42,ssdi_age_exact_old.web.txt,458,13
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/musculoskeletal,count,200154.0,post,42,ssdi_age_exact_old.web.txt,458,14
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/nervous_senses,count,38237.0,post,42,ssdi_age_exact_old.web.txt,458,15
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/respiratory,count,19503.0,post,42,ssdi_age_exact_old.web.txt,458,16
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/skin,count,492.0,post,42,ssdi_age_exact_old.web.txt,458,17
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/other,count,388.0,post,42,ssdi_age_exact_old.web.txt,458,18
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis_broad,50plus/unknown,count,6308.0,post,42,ssdi_age_exact_old.web.txt,458,19
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Total,count,509272.0,pre,37,ssdi_diag_2022.web.txt,18,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Congenital anomalies,count,920.0,pre,37,ssdi_diag_2022.web.txt,19,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,"Endocrine, nutritional, and metabolic diseases",count,10477.0,pre,37,ssdi_diag_2022.web.txt,20,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Infectious and parasitic diseases,count,4423.0,pre,37,ssdi_diag_2022.web.txt,21,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Injuries,count,18342.0,pre,37,ssdi_diag_2022.web.txt,22,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Autism spectrum disorders,count,2378.0,pre,37,ssdi_diag_2022.web.txt,24,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Developmental disorders,count,399.0,pre,37,ssdi_diag_2022.web.txt,25,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Childhood and adolescent disorders not elsewhere classified,count,107.0,pre,37,ssdi_diag_2022.web.txt,26,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Intellectual disorders,count,4905.0,pre,37,ssdi_diag_2022.web.txt,27,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,"Depressive, bipolar, and related disorders",count,19826.0,pre,37,ssdi_diag_2022.web.txt,28,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Neurocognitive disorders,count,12804.0,pre,37,ssdi_diag_2022.web.txt,29,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Schizophrenia spectrum and other psychotic disorders,count,8738.0,pre,37,ssdi_diag_2022.web.txt,30,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Other mental disorders,count,11971.0,pre,37,ssdi_diag_2022.web.txt,31,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Neoplasms,count,69051.0,pre,37,ssdi_diag_2022.web.txt,32,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Blood and blood-forming organs,count,1492.0,pre,37,ssdi_diag_2022.web.txt,34,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Circulatory system,count,55851.0,pre,37,ssdi_diag_2022.web.txt,35,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Digestive system,count,11619.0,pre,37,ssdi_diag_2022.web.txt,36,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Genitourinary system,count,19736.0,pre,37,ssdi_diag_2022.web.txt,37,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Musculoskeletal system and connective tissue,count,175354.0,pre,37,ssdi_diag_2022.web.txt,38,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Nervous system and sense organs,count,48354.0,pre,37,ssdi_diag_2022.web.txt,39,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Respiratory system,count,24390.0,pre,37,ssdi_diag_2022.web.txt,40,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Skin and subcutaneous tissue,count,1174.0,pre,37,ssdi_diag_2022.web.txt,41,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Other,count,757.0,pre,37,ssdi_diag_2022.web.txt,42,3
+SSDI,2022,annual,disabled_workers_asr,awards_diagnosis,Unknown,count,6204.0,pre,37,ssdi_diag_2022.web.txt,43,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Total,count,523834.0,pre,37,ssdi_diag_2023.web.txt,18,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Congenital anomalies,count,1000.0,pre,37,ssdi_diag_2023.web.txt,19,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,"Endocrine, nutritional, and metabolic diseases",count,10055.0,pre,37,ssdi_diag_2023.web.txt,20,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Infectious and parasitic diseases,count,4282.0,pre,37,ssdi_diag_2023.web.txt,21,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Injuries,count,19755.0,pre,37,ssdi_diag_2023.web.txt,22,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Autism spectrum disorders,count,3043.0,pre,37,ssdi_diag_2023.web.txt,24,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Developmental disorders,count,455.0,pre,37,ssdi_diag_2023.web.txt,25,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Childhood and adolescent disorders not elsewhere classified,count,121.0,pre,37,ssdi_diag_2023.web.txt,26,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Intellectual disorders,count,6045.0,pre,37,ssdi_diag_2023.web.txt,27,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,"Depressive, bipolar, and related disorders",count,20465.0,pre,37,ssdi_diag_2023.web.txt,28,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Neurocognitive disorders,count,13881.0,pre,37,ssdi_diag_2023.web.txt,29,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Schizophrenia spectrum and other psychotic disorders,count,9966.0,pre,37,ssdi_diag_2023.web.txt,30,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Other mental disorders,count,12642.0,pre,37,ssdi_diag_2023.web.txt,31,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Neoplasms,count,71319.0,pre,37,ssdi_diag_2023.web.txt,32,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Blood and blood-forming organs,count,1542.0,pre,37,ssdi_diag_2023.web.txt,34,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Circulatory system,count,57066.0,pre,37,ssdi_diag_2023.web.txt,35,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Digestive system,count,11884.0,pre,37,ssdi_diag_2023.web.txt,36,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Genitourinary system,count,20691.0,pre,37,ssdi_diag_2023.web.txt,37,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Musculoskeletal system and connective tissue,count,177992.0,pre,37,ssdi_diag_2023.web.txt,38,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Nervous system and sense organs,count,50936.0,pre,37,ssdi_diag_2023.web.txt,39,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Respiratory system,count,22434.0,pre,37,ssdi_diag_2023.web.txt,40,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Skin and subcutaneous tissue,count,1128.0,pre,37,ssdi_diag_2023.web.txt,41,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Other,count,567.0,pre,37,ssdi_diag_2023.web.txt,42,3
+SSDI,2023,annual,disabled_workers_asr,awards_diagnosis,Unknown,count,6565.0,pre,37,ssdi_diag_2023.web.txt,43,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Total,count,594749.0,mixed,37,ssdi_prior_diag.web.txt,19,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Congenital anomalies,count,1244.0,mixed,37,ssdi_prior_diag.web.txt,20,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,"Endocrine, nutritional, and metabolic diseases",count,11690.0,mixed,37,ssdi_prior_diag.web.txt,21,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Infectious and parasitic diseases,count,3371.0,mixed,37,ssdi_prior_diag.web.txt,22,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Injuries,count,22680.0,mixed,37,ssdi_prior_diag.web.txt,23,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Autism spectrum disorders,count,5035.0,mixed,37,ssdi_prior_diag.web.txt,25,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Developmental disorders,count,747.0,mixed,37,ssdi_prior_diag.web.txt,26,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Childhood and adolescent disorders not elsewhere classified,count,164.0,mixed,37,ssdi_prior_diag.web.txt,27,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Intellectual disorders,count,9580.0,mixed,37,ssdi_prior_diag.web.txt,28,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,"Depressive, bipolar, and related disorders",count,22707.0,mixed,37,ssdi_prior_diag.web.txt,29,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Neurocognitive disorders,count,14797.0,mixed,37,ssdi_prior_diag.web.txt,30,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Schizophrenia spectrum and other psychotic disorders,count,12239.0,mixed,37,ssdi_prior_diag.web.txt,31,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Other mental disorders,count,14730.0,mixed,37,ssdi_prior_diag.web.txt,32,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Neoplasms,count,73887.0,mixed,37,ssdi_prior_diag.web.txt,33,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Blood and blood-forming organs,count,1903.0,mixed,37,ssdi_prior_diag.web.txt,35,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Circulatory system,count,64089.0,mixed,37,ssdi_prior_diag.web.txt,36,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Digestive system,count,13508.0,mixed,37,ssdi_prior_diag.web.txt,37,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Genitourinary system,count,22504.0,mixed,37,ssdi_prior_diag.web.txt,38,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Musculoskeletal system and connective tissue,count,209666.0,mixed,37,ssdi_prior_diag.web.txt,39,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Nervous system and sense organs,count,56936.0,mixed,37,ssdi_prior_diag.web.txt,40,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Respiratory system,count,22895.0,mixed,37,ssdi_prior_diag.web.txt,41,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Skin and subcutaneous tissue,count,979.0,mixed,37,ssdi_prior_diag.web.txt,42,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Other,count,576.0,mixed,37,ssdi_prior_diag.web.txt,43,3
+SSDI,2024,annual,disabled_workers_asr,awards_diagnosis,Unknown,count,8822.0,mixed,37,ssdi_prior_diag.web.txt,44,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Total,count,633307.0,post,37,ssdidiag.web.txt,20,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Congenital anomalies,count,1144.0,post,37,ssdidiag.web.txt,21,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,"Endocrine, nutritional, and metabolic diseases",count,12660.0,post,37,ssdidiag.web.txt,22,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Infectious and parasitic diseases,count,3427.0,post,37,ssdidiag.web.txt,23,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Injuries,count,23986.0,post,37,ssdidiag.web.txt,24,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Autism spectrum disorders,count,4995.0,post,37,ssdidiag.web.txt,26,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Developmental disorders,count,729.0,post,37,ssdidiag.web.txt,27,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Childhood and adolescent disorders not elsewhere classified,count,176.0,post,37,ssdidiag.web.txt,28,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Intellectual disorders,count,9242.0,post,37,ssdidiag.web.txt,29,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,"Depressive, bipolar, and related disorders",count,22463.0,post,37,ssdidiag.web.txt,30,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Neurocognitive disorders,count,15165.0,post,37,ssdidiag.web.txt,31,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Schizophrenia spectrum and other psychotic disorders,count,13522.0,post,37,ssdidiag.web.txt,32,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Other mental disorders,count,14262.0,post,37,ssdidiag.web.txt,33,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Neoplasms,count,74092.0,post,37,ssdidiag.web.txt,34,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Blood and blood-forming organs,count,1920.0,post,37,ssdidiag.web.txt,36,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Circulatory system,count,71637.0,post,37,ssdidiag.web.txt,37,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Digestive system,count,14091.0,post,37,ssdidiag.web.txt,38,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Genitourinary system,count,22813.0,post,37,ssdidiag.web.txt,39,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Musculoskeletal system and connective tissue,count,230519.0,post,37,ssdidiag.web.txt,40,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Nervous system and sense organs,count,60925.0,post,37,ssdidiag.web.txt,41,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Respiratory system,count,22856.0,post,37,ssdidiag.web.txt,42,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Skin and subcutaneous tissue,count,948.0,post,37,ssdidiag.web.txt,43,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Other,count,643.0,post,37,ssdidiag.web.txt,44,3
+SSDI,2025,annual,disabled_workers_asr,awards_diagnosis,Unknown,count,11092.0,post,37,ssdidiag.web.txt,45,3
+SSI,2022,annual,18_64_asr,awards_diagnosis,Total,count,285697.0,pre,65,ssi_awards.web.txt,122,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Total,count,300075.0,pre,65,ssi_awards.web.txt,122,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Total,count,359360.0,mixed,65,ssi_awards.web.txt,122,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Total,count,381492.0,post,65,ssi_awards.web.txt,122,9
+SSI,2022,annual,18_64_asr,awards_age,18–21,count,31063.0,pre,65,ssi_awards.web.txt,124,6
+SSI,2023,annual,18_64_asr,awards_age,18–21,count,34973.0,pre,65,ssi_awards.web.txt,124,7
+SSI,2024,annual,18_64_asr,awards_age,18–21,count,40250.0,mixed,65,ssi_awards.web.txt,124,8
+SSI,2025,annual,18_64_asr,awards_age,18–21,count,41728.0,post,65,ssi_awards.web.txt,124,9
+SSI,2022,annual,18_64_asr,awards_age,22–25,count,11000.0,pre,65,ssi_awards.web.txt,125,6
+SSI,2023,annual,18_64_asr,awards_age,22–25,count,12244.0,pre,65,ssi_awards.web.txt,125,7
+SSI,2024,annual,18_64_asr,awards_age,22–25,count,15416.0,mixed,65,ssi_awards.web.txt,125,8
+SSI,2025,annual,18_64_asr,awards_age,22–25,count,16490.0,post,65,ssi_awards.web.txt,125,9
+SSI,2022,annual,18_64_asr,awards_age,26–29,count,10179.0,pre,65,ssi_awards.web.txt,126,6
+SSI,2023,annual,18_64_asr,awards_age,26–29,count,10588.0,pre,65,ssi_awards.web.txt,126,7
+SSI,2024,annual,18_64_asr,awards_age,26–29,count,12556.0,mixed,65,ssi_awards.web.txt,126,8
+SSI,2025,annual,18_64_asr,awards_age,26–29,count,13062.0,post,65,ssi_awards.web.txt,126,9
+SSI,2022,annual,18_64_asr,awards_age,30–39,count,29697.0,pre,65,ssi_awards.web.txt,127,6
+SSI,2023,annual,18_64_asr,awards_age,30–39,count,30885.0,pre,65,ssi_awards.web.txt,127,7
+SSI,2024,annual,18_64_asr,awards_age,30–39,count,37326.0,mixed,65,ssi_awards.web.txt,127,8
+SSI,2025,annual,18_64_asr,awards_age,30–39,count,38290.0,post,65,ssi_awards.web.txt,127,9
+SSI,2022,annual,18_64_asr,awards_age,40–49,count,42783.0,pre,65,ssi_awards.web.txt,128,6
+SSI,2023,annual,18_64_asr,awards_age,40–49,count,44555.0,pre,65,ssi_awards.web.txt,128,7
+SSI,2024,annual,18_64_asr,awards_age,40–49,count,52337.0,mixed,65,ssi_awards.web.txt,128,8
+SSI,2025,annual,18_64_asr,awards_age,40–49,count,54991.0,post,65,ssi_awards.web.txt,128,9
+SSI,2022,annual,18_64_asr,awards_age,50–59,count,116840.0,pre,65,ssi_awards.web.txt,129,6
+SSI,2023,annual,18_64_asr,awards_age,50–59,count,117971.0,pre,65,ssi_awards.web.txt,129,7
+SSI,2024,annual,18_64_asr,awards_age,50–59,count,140348.0,mixed,65,ssi_awards.web.txt,129,8
+SSI,2025,annual,18_64_asr,awards_age,50–59,count,149864.0,post,65,ssi_awards.web.txt,129,9
+SSI,2022,annual,18_64_asr,awards_age,60–64,count,44135.0,pre,65,ssi_awards.web.txt,130,6
+SSI,2023,annual,18_64_asr,awards_age,60–64,count,48859.0,pre,65,ssi_awards.web.txt,130,7
+SSI,2024,annual,18_64_asr,awards_age,60–64,count,61127.0,mixed,65,ssi_awards.web.txt,130,8
+SSI,2025,annual,18_64_asr,awards_age,60–64,count,67067.0,post,65,ssi_awards.web.txt,130,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Congenital anomalies,count,3002.0,pre,65,ssi_awards.web.txt,138,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Congenital anomalies,count,3710.0,pre,65,ssi_awards.web.txt,138,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Congenital anomalies,count,4075.0,mixed,65,ssi_awards.web.txt,138,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Congenital anomalies,count,4099.0,post,65,ssi_awards.web.txt,138,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,"Endocrine, nutritional, and metabolic diseases",count,6710.0,pre,65,ssi_awards.web.txt,139,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,"Endocrine, nutritional, and metabolic diseases",count,6626.0,pre,65,ssi_awards.web.txt,139,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,"Endocrine, nutritional, and metabolic diseases",count,8047.0,mixed,65,ssi_awards.web.txt,139,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,"Endocrine, nutritional, and metabolic diseases",count,8628.0,post,65,ssi_awards.web.txt,139,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Infectious and parasitic diseases,count,2581.0,pre,65,ssi_awards.web.txt,140,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Infectious and parasitic diseases,count,2699.0,pre,65,ssi_awards.web.txt,140,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Infectious and parasitic diseases,count,2379.0,mixed,65,ssi_awards.web.txt,140,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Infectious and parasitic diseases,count,2409.0,post,65,ssi_awards.web.txt,140,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Injuries,count,10877.0,pre,65,ssi_awards.web.txt,141,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Injuries,count,11585.0,pre,65,ssi_awards.web.txt,141,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Injuries,count,13634.0,mixed,65,ssi_awards.web.txt,141,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Injuries,count,14322.0,post,65,ssi_awards.web.txt,141,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Autism spectrum disorders,count,11885.0,pre,65,ssi_awards.web.txt,143,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Autism spectrum disorders,count,13999.0,pre,65,ssi_awards.web.txt,143,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Autism spectrum disorders,count,17034.0,mixed,65,ssi_awards.web.txt,143,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Autism spectrum disorders,count,18898.0,post,65,ssi_awards.web.txt,143,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Developmental disorders,count,904.0,pre,65,ssi_awards.web.txt,144,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Developmental disorders,count,891.0,pre,65,ssi_awards.web.txt,144,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Developmental disorders,count,1176.0,mixed,65,ssi_awards.web.txt,144,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Developmental disorders,count,1155.0,post,65,ssi_awards.web.txt,144,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Childhood and adolescent disorders not elsewhere classified,count,303.0,pre,65,ssi_awards.web.txt,145,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Childhood and adolescent disorders not elsewhere classified,count,287.0,pre,65,ssi_awards.web.txt,145,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Childhood and adolescent disorders not elsewhere classified,count,309.0,mixed,65,ssi_awards.web.txt,145,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Childhood and adolescent disorders not elsewhere classified,count,265.0,post,65,ssi_awards.web.txt,145,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Intellectual disorders,count,12028.0,pre,65,ssi_awards.web.txt,146,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Intellectual disorders,count,13747.0,pre,65,ssi_awards.web.txt,146,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Intellectual disorders,count,17117.0,mixed,65,ssi_awards.web.txt,146,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Intellectual disorders,count,17878.0,post,65,ssi_awards.web.txt,146,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,"Depressive, bipolar, and related disorders",count,17717.0,pre,65,ssi_awards.web.txt,147,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,"Depressive, bipolar, and related disorders",count,16955.0,pre,65,ssi_awards.web.txt,147,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,"Depressive, bipolar, and related disorders",count,20306.0,mixed,65,ssi_awards.web.txt,147,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,"Depressive, bipolar, and related disorders",count,20281.0,post,65,ssi_awards.web.txt,147,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Neurocognitive disorders,count,6179.0,pre,65,ssi_awards.web.txt,148,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Neurocognitive disorders,count,6743.0,pre,65,ssi_awards.web.txt,148,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Neurocognitive disorders,count,7583.0,mixed,65,ssi_awards.web.txt,148,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Neurocognitive disorders,count,7408.0,post,65,ssi_awards.web.txt,148,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Schizophrenia spectrum and other psychotic disorders,count,18342.0,pre,65,ssi_awards.web.txt,149,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Schizophrenia spectrum and other psychotic disorders,count,19096.0,pre,65,ssi_awards.web.txt,149,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Schizophrenia spectrum and other psychotic disorders,count,23226.0,mixed,65,ssi_awards.web.txt,149,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Schizophrenia spectrum and other psychotic disorders,count,25521.0,post,65,ssi_awards.web.txt,149,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Other mental disorders,count,11543.0,pre,65,ssi_awards.web.txt,150,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Other mental disorders,count,11916.0,pre,65,ssi_awards.web.txt,150,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Other mental disorders,count,14449.0,mixed,65,ssi_awards.web.txt,150,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Other mental disorders,count,13629.0,post,65,ssi_awards.web.txt,150,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Neoplasms,count,20049.0,pre,65,ssi_awards.web.txt,151,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Neoplasms,count,21367.0,pre,65,ssi_awards.web.txt,151,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Neoplasms,count,22161.0,mixed,65,ssi_awards.web.txt,151,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Neoplasms,count,21849.0,post,65,ssi_awards.web.txt,151,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Blood and blood-forming organs,count,757.0,pre,65,ssi_awards.web.txt,153,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Blood and blood-forming organs,count,804.0,pre,65,ssi_awards.web.txt,153,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Blood and blood-forming organs,count,1021.0,mixed,65,ssi_awards.web.txt,153,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Blood and blood-forming organs,count,1095.0,post,65,ssi_awards.web.txt,153,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Circulatory system,count,28877.0,pre,65,ssi_awards.web.txt,154,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Circulatory system,count,30359.0,pre,65,ssi_awards.web.txt,154,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Circulatory system,count,36242.0,mixed,65,ssi_awards.web.txt,154,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Circulatory system,count,39759.0,post,65,ssi_awards.web.txt,154,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Digestive system,count,6144.0,pre,65,ssi_awards.web.txt,155,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Digestive system,count,6216.0,pre,65,ssi_awards.web.txt,155,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Digestive system,count,7247.0,mixed,65,ssi_awards.web.txt,155,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Digestive system,count,7522.0,post,65,ssi_awards.web.txt,155,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Genitourinary system,count,9377.0,pre,65,ssi_awards.web.txt,156,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Genitourinary system,count,10270.0,pre,65,ssi_awards.web.txt,156,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Genitourinary system,count,11322.0,mixed,65,ssi_awards.web.txt,156,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Genitourinary system,count,11239.0,post,65,ssi_awards.web.txt,156,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Musculoskeletal system and connective tissue,count,77171.0,pre,65,ssi_awards.web.txt,157,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Musculoskeletal system and connective tissue,count,79438.0,pre,65,ssi_awards.web.txt,157,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Musculoskeletal system and connective tissue,count,100322.0,mixed,65,ssi_awards.web.txt,157,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Musculoskeletal system and connective tissue,count,109390.0,post,65,ssi_awards.web.txt,157,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Nervous system and sense organs,count,24413.0,pre,65,ssi_awards.web.txt,158,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Nervous system and sense organs,count,26666.0,pre,65,ssi_awards.web.txt,158,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Nervous system and sense organs,count,31538.0,mixed,65,ssi_awards.web.txt,158,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Nervous system and sense organs,count,33101.0,post,65,ssi_awards.web.txt,158,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Respiratory system,count,12640.0,pre,65,ssi_awards.web.txt,159,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Respiratory system,count,12579.0,pre,65,ssi_awards.web.txt,159,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Respiratory system,count,14004.0,mixed,65,ssi_awards.web.txt,159,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Respiratory system,count,14628.0,post,65,ssi_awards.web.txt,159,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Skin and subcutaneous tissue,count,756.0,pre,65,ssi_awards.web.txt,160,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Skin and subcutaneous tissue,count,785.0,pre,65,ssi_awards.web.txt,160,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Skin and subcutaneous tissue,count,619.0,mixed,65,ssi_awards.web.txt,160,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Skin and subcutaneous tissue,count,663.0,post,65,ssi_awards.web.txt,160,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Other,count,538.0,pre,65,ssi_awards.web.txt,161,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Other,count,496.0,pre,65,ssi_awards.web.txt,161,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Other,count,547.0,mixed,65,ssi_awards.web.txt,161,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Other,count,537.0,post,65,ssi_awards.web.txt,161,9
+SSI,2022,annual,18_64_asr,awards_diagnosis,Unknown,count,2904.0,pre,65,ssi_awards.web.txt,162,6
+SSI,2023,annual,18_64_asr,awards_diagnosis,Unknown,count,2841.0,pre,65,ssi_awards.web.txt,162,7
+SSI,2024,annual,18_64_asr,awards_diagnosis,Unknown,count,5002.0,mixed,65,ssi_awards.web.txt,162,8
+SSI,2025,annual,18_64_asr,awards_diagnosis,Unknown,count,7216.0,post,65,ssi_awards.web.txt,162,9
+SSI,2022-01,monthly,blind_disabled,awards,all,count,28666.0,pre,1,ssi_monthly_2022-01.web.txt,29,3
+SSI,2022-02,monthly,blind_disabled,awards,all,count,38623.0,pre,1,ssi_monthly_2022-02.web.txt,26,3
+SSI,2022-03,monthly,blind_disabled,awards,all,count,33794.0,pre,1,ssi_monthly_2022-03.web.txt,26,3
+SSI,2022-04,monthly,blind_disabled,awards,all,count,32272.0,pre,1,ssi_monthly_2022-04.web.txt,29,3
+SSI,2022-05,monthly,blind_disabled,awards,all,count,39927.0,pre,1,ssi_monthly_2022-05.web.txt,29,3
+SSI,2022-06,monthly,blind_disabled,awards,all,count,30031.0,pre,1,ssi_monthly_2022-06.web.txt,26,3
+SSI,2022-07,monthly,blind_disabled,awards,all,count,29673.0,pre,1,ssi_monthly_2022-07.web.txt,26,3
+SSI,2022-08,monthly,blind_disabled,awards,all,count,37867.0,pre,1,ssi_monthly_2022-08.web.txt,26,3
+SSI,2022-09,monthly,blind_disabled,awards,all,count,31347.0,pre,1,ssi_monthly_2022-09.web.txt,29,3
+SSI,2022-10,monthly,blind_disabled,awards,all,count,30583.0,pre,1,ssi_monthly_2022-10.web.txt,26,3
+SSI,2022-11,monthly,blind_disabled,awards,all,count,32433.0,pre,1,ssi_monthly_2022-11.web.txt,26,3
+SSI,2022-12,monthly,blind_disabled,awards,all,count,37941.0,pre,1,ssi_monthly_2022-12.web.txt,26,3
+SSI,2023-01,monthly,blind_disabled,awards,all,count,35015.0,pre,1,ssi_monthly_2023-01.web.txt,26,3
+SSI,2023-02,monthly,blind_disabled,awards,all,count,33954.0,pre,1,ssi_monthly_2023-02.web.txt,29,3
+SSI,2023-03,monthly,blind_disabled,awards,all,count,35102.0,pre,1,ssi_monthly_2023-03.web.txt,26,3
+SSI,2023-04,monthly,blind_disabled,awards,all,count,35544.0,pre,1,ssi_monthly_2023-04.web.txt,29,3
+SSI,2023-05,monthly,blind_disabled,awards,all,count,43351.0,pre,1,ssi_monthly_2023-05.web.txt,29,3
+SSI,2023-06,monthly,blind_disabled,awards,all,count,34343.0,pre,1,ssi_monthly_2023-06.web.txt,26,3
+SSI,2023-07,monthly,blind_disabled,awards,all,count,33624.0,pre,1,ssi_monthly_2023-07.web.txt,29,3
+SSI,2023-08,monthly,blind_disabled,awards,all,count,43320.0,pre,1,ssi_monthly_2023-08.web.txt,26,3
+SSI,2023-09,monthly,blind_disabled,awards,all,count,36761.0,pre,1,ssi_monthly_2023-09.web.txt,29,3
+SSI,2023-10,monthly,blind_disabled,awards,all,count,42738.0,pre,1,ssi_monthly_2023-10.web.txt,26,3
+SSI,2023-11,monthly,blind_disabled,awards,all,count,31471.0,pre,1,ssi_monthly_2023-11.web.txt,29,3
+SSI,2023-12,monthly,blind_disabled,awards,all,count,42217.0,pre,1,ssi_monthly_2023-12.web.txt,29,3
+SSI,2024-01,monthly,blind_disabled,awards,all,count,39906.0,pre,1,ssi_monthly_2024-01.web.txt,26,3
+SSI,2024-02,monthly,blind_disabled,awards,all,count,38407.0,pre,1,ssi_monthly_2024-02.web.txt,29,3
+SSI,2024-03,monthly,blind_disabled,awards,all,count,42366.0,pre,1,ssi_monthly_2024-03.web.txt,29,3
+SSI,2024-04,monthly,blind_disabled,awards,all,count,51365.0,pre,1,ssi_monthly_2024-04.web.txt,26,3
+SSI,2024-05,monthly,blind_disabled,awards,all,count,41483.0,pre,1,ssi_monthly_2024-05.web.txt,29,3
+SSI,2024-06,monthly,blind_disabled,awards,all,count,37238.0,mixed,1,ssi_monthly_2024-06.web.txt,26,3
+SSI,2024-07,monthly,blind_disabled,awards,all,count,47791.0,post,1,ssi_monthly_2024-07.web.txt,26,3
+SSI,2024-08,monthly,blind_disabled,awards,all,count,46389.0,post,1,ssi_monthly_2024-08.web.txt,26,3
+SSI,2024-09,monthly,blind_disabled,awards,all,count,55126.0,post,1,ssi_monthly_2024-09.web.txt,29,3
+SSI,2024-10,monthly,blind_disabled,awards,all,count,44687.0,post,1,ssi_monthly_2024-10.web.txt,29,3
+SSI,2024-11,monthly,blind_disabled,awards,all,count,43919.0,post,1,ssi_monthly_2024-11.web.txt,29,3
+SSI,2024-12,monthly,blind_disabled,awards,all,count,45781.0,post,1,ssi_monthly_2024-12.web.txt,29,3
+SSI,2025-01,monthly,blind_disabled,awards,all,count,37140.0,post,1,ssi_monthly_2025-01.web.txt,29,3
+SSI,2025-02,monthly,blind_disabled,awards,all,count,43564.0,post,1,ssi_monthly_2025-02.web.txt,29,3
+SSI,2025-03,monthly,blind_disabled,awards,all,count,46036.0,post,1,ssi_monthly_2025-03.web.txt,26,3
+SSI,2025-04,monthly,blind_disabled,awards,all,count,54142.0,post,1,ssi_monthly_2025-04.web.txt,29,3
+SSI,2025-05,monthly,blind_disabled,awards,all,count,48381.0,post,1,ssi_monthly_2025-05.web.txt,26,3
+SSI,2025-06,monthly,blind_disabled,awards,all,count,52219.0,post,1,ssi_monthly_2025-06.web.txt,29,3
+SSI,2025-07,monthly,blind_disabled,awards,all,count,43121.0,post,1,ssi_monthly_2025-07.web.txt,29,3
+SSI,2025-08,monthly,blind_disabled,awards,all,count,44612.0,post,1,ssi_monthly_2025-08.web.txt,29,3
+SSI,2025-09,monthly,blind_disabled,awards,all,count,54266.0,post,1,ssi_monthly_2025-09.web.txt,29,3
+SSI,2025-10,monthly,blind_disabled,awards,all,count,46832.0,post,1,ssi_monthly_2025-10.web.txt,29,3
+SSI,2025-11,monthly,blind_disabled,awards,all,count,47112.0,post,1,ssi_monthly_2025-11.web.txt,29,3
+SSI,2025-12,monthly,blind_disabled,awards,all,count,46195.0,post,1,ssi_monthly_2025-12.web.txt,29,3
+SSI,2026-01,monthly,blind_disabled,awards,all,count,37823.0,post,1,ssi_monthly_2026-01.web.txt,29,3
+SSI,2026-02,monthly,blind_disabled,awards,all,count,39033.0,post,1,ssi_monthly_2026-02.web.txt,29,3
+SSI,2026-03,monthly,blind_disabled,awards,all,count,50847.0,post,1,ssi_monthly_2026-03.web.txt,29,3
+SSI,2026-04,monthly,blind_disabled,awards,all,count,42595.0,post,1,ssi_monthly_2026-04.web.txt,29,3
+SSI,2026-05,monthly,blind_disabled,awards,all,count,39304.0,post,1,ssi_monthly_2026-05.web.txt,29,3
+SSI,2026-06,monthly,blind_disabled,awards,all,count,42562.0,post,1,ssi_monthly_2026-06.web.txt,29,3
+SSI,2026-07,monthly,blind_disabled,awards,all,count,38419.0,post,1,ssi_monthly_2026-07.web.txt,29,3
+SSI,2026-08,monthly,blind_disabled,awards,all,count,40590.0,post,1,ssi_monthly_2026-08.web.txt,29,3
+SSI,2026-09,monthly,blind_disabled,awards,all,count,49175.0,post,1,ssi_monthly_2026-09.web.txt,29,3
+SSI,2026-10,monthly,blind_disabled,awards,all,count,40840.0,post,1,ssi_monthly_2026-10.web.txt,29,3
+SSI,2022,annual,blind_disabled,awards,all,count,403157.0,pre,1 (12 monthly tables),ssi_monthly_2022-12.web.txt,sum of the 12 months,3
+SSI,2023,annual,blind_disabled,awards,all,count,447440.0,pre,1 (12 monthly tables),ssi_monthly_2023-12.web.txt,sum of the 12 months,3
+SSI,2024,annual,blind_disabled,awards,all,count,534458.0,mixed,1 (12 monthly tables),ssi_monthly_2024-12.web.txt,sum of the 12 months,3
+SSI,2025,annual,blind_disabled,awards,all,count,563620.0,post,1 (12 monthly tables),ssi_monthly_2025-12.web.txt,sum of the 12 months,3

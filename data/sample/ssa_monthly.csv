@@ -1,0 +1,4 @@
+period,program,scope,applications,receipts,awards,recipients,terminations,payments_thousand_usd,source_id
+2026-09,SSDI,disabled_workers,165581,108742,56865,6958832,70957,,B01
+2026-10,SSDI,disabled_workers,208439,162901,55816,6939771,75913,,B01
+2026-10,SSI,blind_or_disabled_all_ages,,,40840,6110383,,4980515,B03

@@ -1,0 +1,4 @@
+program,scope,filing_year,vintage,applications,pending,technical_denials,medical_denials,subsequent_nonmedical_denials,awards,subsequent_denials,award_rate_pct,allowance_rate_pct,source_id
+SSDI,disabled_workers,2015,2025_report,2383373,0,892521,714073,26452,748126,2201,31.4,50.3,B02
+SSDI,disabled_workers,2024,2025_report,1807773,208599,803263,407548,29533,357754,1076,22.4,45.1,B02
+SSI,disability_age_18_64,2024,2025_report,916453,157294,146741,355818,2500,214038,40062,28.2,41.5,B04

@@ -1,0 +1,331 @@
+program,year,scope,diagnosis,awards_count,total_awards,share_pct,table,source_file,source_row,source_column,source_label
+SSDI,2015,disabled_workers_asr,all,741478.0,741478.0,100.0,37,ssdi_diag_2015.web.txt,15,3,Total
+SSDI,2015,disabled_workers_asr,autism_spectrum,1856.0,741478.0,0.25031086559547283,37,ssdi_diag_2015.web.txt,21,3,Autistic disorders
+SSDI,2015,disabled_workers_asr,childhood_other,525.0,741478.0,0.07080452825302976,37,ssdi_diag_2015.web.txt,23,3,Childhood and adolescent disorders not elsewhere classified
+SSDI,2015,disabled_workers_asr,circulatory,81993.0,741478.0,11.058048923906036,37,ssdi_diag_2015.web.txt,32,3,Circulatory system
+SSDI,2015,disabled_workers_asr,depressive_bipolar_related,50488.0,741478.0,6.8091028998837455,37,ssdi_diag_2015.web.txt,25,3,Mood disorders
+SSDI,2015,disabled_workers_asr,developmental,609.0,741478.0,0.08213325277351452,37,ssdi_diag_2015.web.txt,22,3,Developmental disorders
+SSDI,2015,disabled_workers_asr,intellectual_disorders,8397.0,741478.0,1.132467854744173,37,ssdi_diag_2015.web.txt,24,3,Intellectual disability
+SSDI,2015,disabled_workers_asr,mental_other,20365.0,741478.0,2.74654136737705,37,ssdi_diag_2015.web.txt,28,3,Other mental disorders
+SSDI,2015,disabled_workers_asr,mental_total,111913.0,741478.0,15.093232705488228,40,ssdi_age_exact_table40.web.txt,213,6,all/mental
+SSDI,2015,disabled_workers_asr,musculoskeletal,269355.0,741478.0,36.3267689668473,37,ssdi_diag_2015.web.txt,35,3,Musculoskeletal system and connective tissue
+SSDI,2015,disabled_workers_asr,neoplasms,83098.0,741478.0,11.207075597657651,37,ssdi_diag_2015.web.txt,29,3,Neoplasms
+SSDI,2015,disabled_workers_asr,nervous_senses,63234.0,741478.0,8.528101980099207,37,ssdi_diag_2015.web.txt,36,3,Nervous system and sense organs
+SSDI,2015,disabled_workers_asr,neurocognitive,17269.0,741478.0,2.3289969493363256,37,ssdi_diag_2015.web.txt,26,3,Organic mental disorders
+SSDI,2015,disabled_workers_asr,schizophrenia_psychotic,12404.0,741478.0,1.6728749875249165,37,ssdi_diag_2015.web.txt,27,3,Schizophrenic and other psychotic disorders
+SSDI,2015,disabled_workers_asr,unknown,8036.0,741478.0,1.0837813124597089,37,ssdi_diag_2015.web.txt,40,3,Unknown
+SSDI,2016,disabled_workers_asr,all,706448.0,706448.0,100.0,37,ssdi_diag_2016.web.txt,15,3,Total
+SSDI,2016,disabled_workers_asr,autism_spectrum,,706448.0,,37,ssdi_diag_2016.web.txt,21,3,Autistic disorders
+SSDI,2016,disabled_workers_asr,childhood_other,455.0,706448.0,0.06440672208003986,37,ssdi_diag_2016.web.txt,23,3,Childhood and adolescent disorders not elsewhere classified
+SSDI,2016,disabled_workers_asr,circulatory,78369.0,706448.0,11.093385500418998,37,ssdi_diag_2016.web.txt,32,3,Circulatory system
+SSDI,2016,disabled_workers_asr,depressive_bipolar_related,44721.0,706448.0,6.330402237673544,37,ssdi_diag_2016.web.txt,25,3,Mood disorders
+SSDI,2016,disabled_workers_asr,developmental,,706448.0,,37,ssdi_diag_2016.web.txt,22,3,Developmental disorders
+SSDI,2016,disabled_workers_asr,intellectual_disorders,7975.0,706448.0,1.128887051842457,37,ssdi_diag_2016.web.txt,24,3,Intellectual disability
+SSDI,2016,disabled_workers_asr,mental_other,19335.0,706448.0,2.7369318053133425,37,ssdi_diag_2016.web.txt,28,3,Other mental disorders
+SSDI,2016,disabled_workers_asr,mental_total,103001.0,706448.0,14.580124793332276,40,ssdi_age_exact_table40.web.txt,214,6,all/mental
+SSDI,2016,disabled_workers_asr,musculoskeletal,258506.0,706448.0,36.59236065499513,37,ssdi_diag_2016.web.txt,35,3,Musculoskeletal system and connective tissue
+SSDI,2016,disabled_workers_asr,neoplasms,80382.0,706448.0,11.378332163159921,37,ssdi_diag_2016.web.txt,29,3,Neoplasms
+SSDI,2016,disabled_workers_asr,nervous_senses,60593.0,706448.0,8.57713518900188,37,ssdi_diag_2016.web.txt,36,3,Nervous system and sense organs
+SSDI,2016,disabled_workers_asr,neurocognitive,16496.0,706448.0,2.3350621701809615,37,ssdi_diag_2016.web.txt,26,3,Organic mental disorders
+SSDI,2016,disabled_workers_asr,schizophrenia_psychotic,11620.0,706448.0,1.6448485946594795,37,ssdi_diag_2016.web.txt,27,3,Schizophrenic and other psychotic disorders
+SSDI,2016,disabled_workers_asr,unknown,7861.0,706448.0,1.1127499830136118,37,ssdi_diag_2016.web.txt,40,3,Unknown
+SSDI,2017,disabled_workers_asr,all,715921.0,715921.0,100.0,37,ssdi_diag_2017.web.txt,15,3,Total
+SSDI,2017,disabled_workers_asr,autism_spectrum,2931.0,715921.0,0.4094027134278782,37,ssdi_diag_2017.web.txt,21,3,Autistic disorders
+SSDI,2017,disabled_workers_asr,childhood_other,923.0,715921.0,0.12892483947251163,37,ssdi_diag_2017.web.txt,23,3,Childhood and adolescent disorders not elsewhere classified
+SSDI,2017,disabled_workers_asr,circulatory,73737.0,715921.0,10.299600095541267,37,ssdi_diag_2017.web.txt,32,3,Circulatory system
+SSDI,2017,disabled_workers_asr,depressive_bipolar_related,43973.0,715921.0,6.142158143147079,37,ssdi_diag_2017.web.txt,25,3,Mood disorders
+SSDI,2017,disabled_workers_asr,developmental,751.0,715921.0,0.10489984230103601,37,ssdi_diag_2017.web.txt,22,3,Developmental disorders
+SSDI,2017,disabled_workers_asr,intellectual_disorders,9762.0,715921.0,1.363558269697355,37,ssdi_diag_2017.web.txt,24,3,Intellectual disability
+SSDI,2017,disabled_workers_asr,mental_other,20691.0,715921.0,2.8901233515988496,37,ssdi_diag_2017.web.txt,28,3,Other mental disorders
+SSDI,2017,disabled_workers_asr,mental_total,108522.0,715921.0,15.158376413039987,40,ssdi_age_exact_table40.web.txt,215,6,all/mental
+SSDI,2017,disabled_workers_asr,musculoskeletal,262559.0,715921.0,36.67429786247365,37,ssdi_diag_2017.web.txt,35,3,Musculoskeletal system and connective tissue
+SSDI,2017,disabled_workers_asr,neoplasms,80276.0,715921.0,11.21296902870568,37,ssdi_diag_2017.web.txt,29,3,Neoplasms
+SSDI,2017,disabled_workers_asr,nervous_senses,63602.0,715921.0,8.883941105233678,37,ssdi_diag_2017.web.txt,36,3,Nervous system and sense organs
+SSDI,2017,disabled_workers_asr,neurocognitive,16488.0,715921.0,2.303047403274942,37,ssdi_diag_2017.web.txt,26,3,Organic mental disorders
+SSDI,2017,disabled_workers_asr,schizophrenia_psychotic,13003.0,715921.0,1.8162618501203345,37,ssdi_diag_2017.web.txt,27,3,Schizophrenic and other psychotic disorders
+SSDI,2017,disabled_workers_asr,unknown,8383.0,715921.0,1.1709392516772101,37,ssdi_diag_2017.web.txt,40,3,Unknown
+SSDI,2018,disabled_workers_asr,all,686723.0,686723.0,100.0,37,ssdi_diag_2018.web.txt,15,3,Total
+SSDI,2018,disabled_workers_asr,autism_spectrum,,686723.0,,37,ssdi_diag_2018.web.txt,21,3,Autistic disorders
+SSDI,2018,disabled_workers_asr,childhood_other,974.0,686723.0,0.14183302437809714,37,ssdi_diag_2018.web.txt,23,3,Childhood and adolescent disorders not elsewhere classified
+SSDI,2018,disabled_workers_asr,circulatory,72465.0,686723.0,10.552289642257504,37,ssdi_diag_2018.web.txt,32,3,Circulatory system
+SSDI,2018,disabled_workers_asr,depressive_bipolar_related,38329.0,686723.0,5.581435309433353,37,ssdi_diag_2018.web.txt,25,3,Mood disorders
+SSDI,2018,disabled_workers_asr,developmental,,686723.0,,37,ssdi_diag_2018.web.txt,22,3,Developmental disorders
+SSDI,2018,disabled_workers_asr,intellectual_disorders,7292.0,686723.0,1.0618546342557333,37,ssdi_diag_2018.web.txt,24,3,Intellectual disability
+SSDI,2018,disabled_workers_asr,mental_other,18380.0,686723.0,2.6764794538700465,37,ssdi_diag_2018.web.txt,28,3,Other mental disorders
+SSDI,2018,disabled_workers_asr,mental_total,95558.0,686723.0,13.915072015936557,40,ssdi_age_exact_table40.web.txt,216,6,all/mental
+SSDI,2018,disabled_workers_asr,musculoskeletal,257927.0,686723.0,37.55910316095427,37,ssdi_diag_2018.web.txt,35,3,Musculoskeletal system and connective tissue
+SSDI,2018,disabled_workers_asr,neoplasms,77344.0,686723.0,11.262765336241833,37,ssdi_diag_2018.web.txt,29,3,Neoplasms
+SSDI,2018,disabled_workers_asr,nervous_senses,61252.0,686723.0,8.91946243245093,37,ssdi_diag_2018.web.txt,36,3,Nervous system and sense organs
+SSDI,2018,disabled_workers_asr,neurocognitive,14976.0,686723.0,2.180791964154397,37,ssdi_diag_2018.web.txt,26,3,Organic mental disorders
+SSDI,2018,disabled_workers_asr,schizophrenia_psychotic,12310.0,686723.0,1.792571386133856,37,ssdi_diag_2018.web.txt,27,3,Schizophrenic and other psychotic disorders
+SSDI,2018,disabled_workers_asr,unknown,,686723.0,,37,ssdi_diag_2018.web.txt,40,3,Unknown
+SSDI,2019,disabled_workers_asr,all,679449.0,679449.0,100.0,37,ssdi_diag_2019.web.txt,18,3,Total
+SSDI,2019,disabled_workers_asr,autism_spectrum,2555.0,679449.0,0.3760399971153096,37,ssdi_diag_2019.web.txt,24,3,Autistic disorders
+SSDI,2019,disabled_workers_asr,childhood_other,845.0,679449.0,0.12436547849801825,37,ssdi_diag_2019.web.txt,26,3,Childhood and adolescent disorders not elsewhere classified
+SSDI,2019,disabled_workers_asr,circulatory,72175.0,679449.0,10.62257800070351,37,ssdi_diag_2019.web.txt,35,3,Circulatory system
+SSDI,2019,disabled_workers_asr,depressive_bipolar_related,35172.0,679449.0,5.176547467138814,37,ssdi_diag_2019.web.txt,28,3,Mood disorders
+SSDI,2019,disabled_workers_asr,developmental,538.0,679449.0,0.079181807611756,37,ssdi_diag_2019.web.txt,25,3,Developmental disorders
+SSDI,2019,disabled_workers_asr,intellectual_disorders,6725.0,679449.0,0.9897725951469499,37,ssdi_diag_2019.web.txt,27,3,Intellectual disability
+SSDI,2019,disabled_workers_asr,mental_other,17542.0,679449.0,2.5817978980026464,37,ssdi_diag_2019.web.txt,31,3,Other mental disorders
+SSDI,2019,disabled_workers_asr,mental_total,90589.0,679449.0,13.33271518539287,40,ssdi_age_exact_table40.web.txt,217,6,all/mental
+SSDI,2019,disabled_workers_asr,musculoskeletal,255926.0,679449.0,37.66669757406369,37,ssdi_diag_2019.web.txt,38,3,Musculoskeletal system and connective tissue
+SSDI,2019,disabled_workers_asr,neoplasms,78597.0,679449.0,11.56775563728845,37,ssdi_diag_2019.web.txt,32,3,Neoplasms
+SSDI,2019,disabled_workers_asr,nervous_senses,61908.0,679449.0,9.111500642432324,37,ssdi_diag_2019.web.txt,39,3,Nervous system and sense organs
+SSDI,2019,disabled_workers_asr,neurocognitive,14965.0,679449.0,2.202519983103956,37,ssdi_diag_2019.web.txt,29,3,Organic mental disorders
+SSDI,2019,disabled_workers_asr,schizophrenia_psychotic,12247.0,679449.0,1.8024899587754195,37,ssdi_diag_2019.web.txt,30,3,Schizophrenic and other psychotic disorders
+SSDI,2019,disabled_workers_asr,unknown,8324.0,679449.0,1.2251103467662767,37,ssdi_diag_2019.web.txt,43,3,Unknown
+SSDI,2020,disabled_workers_asr,all,619636.0,619636.0,100.0,37,ssdi_diag_2020.web.txt,18,3,Total
+SSDI,2020,disabled_workers_asr,autism_spectrum,3123.0,619636.0,0.5040055774680618,37,ssdi_diag_2020.web.txt,24,3,Autism spectrum disorders
+SSDI,2020,disabled_workers_asr,childhood_other,231.0,619636.0,0.03727995145537057,37,ssdi_diag_2020.web.txt,26,3,Childhood and adolescent disorders not elsewhere classified
+SSDI,2020,disabled_workers_asr,circulatory,66013.0,619636.0,10.653512707460509,37,ssdi_diag_2020.web.txt,35,3,Circulatory system
+SSDI,2020,disabled_workers_asr,depressive_bipolar_related,29449.0,619636.0,4.752628962810424,37,ssdi_diag_2020.web.txt,28,3,"Depressive, bipolar, and related disorders"
+SSDI,2020,disabled_workers_asr,developmental,492.0,619636.0,0.07940145504780226,37,ssdi_diag_2020.web.txt,25,3,Developmental disorders
+SSDI,2020,disabled_workers_asr,intellectual_disorders,6842.0,619636.0,1.1041966573924045,37,ssdi_diag_2020.web.txt,27,3,Intellectual disorders
+SSDI,2020,disabled_workers_asr,mental_other,16326.0,619636.0,2.634772672988658,37,ssdi_diag_2020.web.txt,31,3,Other mental disorders
+SSDI,2020,disabled_workers_asr,mental_total,81194.0,619636.0,13.103499473884668,40,ssdi_age_exact_table40.web.txt,218,6,all/mental
+SSDI,2020,disabled_workers_asr,musculoskeletal,231276.0,619636.0,37.32449373503153,37,ssdi_diag_2020.web.txt,38,3,Musculoskeletal system and connective tissue
+SSDI,2020,disabled_workers_asr,neoplasms,74094.0,619636.0,11.957665468113538,37,ssdi_diag_2020.web.txt,32,3,Neoplasms
+SSDI,2020,disabled_workers_asr,nervous_senses,55320.0,619636.0,8.927822140740693,37,ssdi_diag_2020.web.txt,39,3,Nervous system and sense organs
+SSDI,2020,disabled_workers_asr,neurocognitive,13087.0,619636.0,2.112046427257293,37,ssdi_diag_2020.web.txt,29,3,Neurocognitive disorders
+SSDI,2020,disabled_workers_asr,schizophrenia_psychotic,11644.0,619636.0,1.8791677694646534,37,ssdi_diag_2020.web.txt,30,3,Schizophrenia spectrum and other psychotic disorders
+SSDI,2020,disabled_workers_asr,unknown,8256.0,619636.0,1.3323951481192184,37,ssdi_diag_2020.web.txt,43,3,Unknown
+SSDI,2021,disabled_workers_asr,all,540353.0,540353.0,100.0,37,ssdi_diag_2021.web.txt,18,3,Total
+SSDI,2021,disabled_workers_asr,autism_spectrum,2548.0,540353.0,0.4715436020527322,37,ssdi_diag_2021.web.txt,24,3,Autism spectrum disorders
+SSDI,2021,disabled_workers_asr,childhood_other,183.0,540353.0,0.03386675006893642,37,ssdi_diag_2021.web.txt,26,3,Childhood and adolescent disorders not elsewhere classified
+SSDI,2021,disabled_workers_asr,circulatory,59129.0,540353.0,10.942661556427002,37,ssdi_diag_2021.web.txt,35,3,Circulatory system
+SSDI,2021,disabled_workers_asr,depressive_bipolar_related,22225.0,540353.0,4.1130520233995185,37,ssdi_diag_2021.web.txt,28,3,"Depressive, bipolar, and related disorders"
+SSDI,2021,disabled_workers_asr,developmental,416.0,540353.0,0.07698671053922158,37,ssdi_diag_2021.web.txt,25,3,Developmental disorders
+SSDI,2021,disabled_workers_asr,intellectual_disorders,5361.0,540353.0,0.9921292192326128,37,ssdi_diag_2021.web.txt,27,3,Intellectual disorders
+SSDI,2021,disabled_workers_asr,mental_other,13130.0,540353.0,2.429893051394181,37,ssdi_diag_2021.web.txt,31,3,Other mental disorders
+SSDI,2021,disabled_workers_asr,mental_total,65435.0,540353.0,12.109676452245106,40,ssdi_age_exact_table40.web.txt,219,6,all/mental
+SSDI,2021,disabled_workers_asr,musculoskeletal,195469.0,540353.0,36.17431567882477,37,ssdi_diag_2021.web.txt,38,3,Musculoskeletal system and connective tissue
+SSDI,2021,disabled_workers_asr,neoplasms,68221.0,540353.0,12.625265335808258,37,ssdi_diag_2021.web.txt,32,3,Neoplasms
+SSDI,2021,disabled_workers_asr,nervous_senses,50548.0,540353.0,9.354625587347531,37,ssdi_diag_2021.web.txt,39,3,Nervous system and sense organs
+SSDI,2021,disabled_workers_asr,neurocognitive,12460.0,540353.0,2.305900032016108,37,ssdi_diag_2021.web.txt,29,3,Neurocognitive disorders
+SSDI,2021,disabled_workers_asr,schizophrenia_psychotic,9112.0,540353.0,1.6863050635417958,37,ssdi_diag_2021.web.txt,30,3,Schizophrenia spectrum and other psychotic disorders
+SSDI,2021,disabled_workers_asr,unknown,6163.0,540353.0,1.1405507140702467,37,ssdi_diag_2021.web.txt,43,3,Unknown
+SSDI,2022,disabled_workers_asr,all,509272.0,509272.0,100.0,37,ssdi_diag_2022.web.txt,18,3,Total
+SSDI,2022,disabled_workers_asr,autism_spectrum,2378.0,509272.0,0.46694104525675867,37,ssdi_diag_2022.web.txt,24,3,Autism spectrum disorders
+SSDI,2022,disabled_workers_asr,childhood_other,107.0,509272.0,0.021010383449315887,37,ssdi_diag_2022.web.txt,26,3,Childhood and adolescent disorders not elsewhere classified
+SSDI,2022,disabled_workers_asr,circulatory,55851.0,509272.0,10.966831084371416,37,ssdi_diag_2022.web.txt,35,3,Circulatory system
+SSDI,2022,disabled_workers_asr,depressive_bipolar_related,19826.0,509272.0,3.893008058562026,37,ssdi_diag_2022.web.txt,28,3,"Depressive, bipolar, and related disorders"
+SSDI,2022,disabled_workers_asr,developmental,399.0,509272.0,0.07834713080632746,37,ssdi_diag_2022.web.txt,25,3,Developmental disorders
+SSDI,2022,disabled_workers_asr,intellectual_disorders,4905.0,509272.0,0.9631395403634992,37,ssdi_diag_2022.web.txt,27,3,Intellectual disorders
+SSDI,2022,disabled_workers_asr,mental_other,11971.0,509272.0,2.3506102829136495,37,ssdi_diag_2022.web.txt,31,3,Other mental disorders
+SSDI,2022,disabled_workers_asr,mental_total,61128.0,509272.0,12.003016069997958,40,ssdi_age_exact_table40.web.txt,220,6,all/mental
+SSDI,2022,disabled_workers_asr,musculoskeletal,175354.0,509272.0,34.432287657676056,37,ssdi_diag_2022.web.txt,38,3,Musculoskeletal system and connective tissue
+SSDI,2022,disabled_workers_asr,neoplasms,69051.0,509272.0,13.558766238866461,37,ssdi_diag_2022.web.txt,32,3,Neoplasms
+SSDI,2022,disabled_workers_asr,nervous_senses,48354.0,509272.0,9.494729731852527,37,ssdi_diag_2022.web.txt,39,3,Nervous system and sense organs
+SSDI,2022,disabled_workers_asr,neurocognitive,12804.0,509272.0,2.5141770998601927,37,ssdi_diag_2022.web.txt,29,3,Neurocognitive disorders
+SSDI,2022,disabled_workers_asr,schizophrenia_psychotic,8738.0,509272.0,1.715782528786189,37,ssdi_diag_2022.web.txt,30,3,Schizophrenia spectrum and other psychotic disorders
+SSDI,2022,disabled_workers_asr,unknown,6204.0,509272.0,1.2182095226126706,37,ssdi_diag_2022.web.txt,43,3,Unknown
+SSDI,2023,disabled_workers_asr,all,523834.0,523834.0,100.0,37,ssdi_diag_2023.web.txt,18,3,Total
+SSDI,2023,disabled_workers_asr,autism_spectrum,3043.0,523834.0,0.5809092193328421,37,ssdi_diag_2023.web.txt,24,3,Autism spectrum disorders
+SSDI,2023,disabled_workers_asr,childhood_other,121.0,523834.0,0.023098920650435062,37,ssdi_diag_2023.web.txt,26,3,Childhood and adolescent disorders not elsewhere classified
+SSDI,2023,disabled_workers_asr,circulatory,57066.0,523834.0,10.89390913915477,37,ssdi_diag_2023.web.txt,35,3,Circulatory system
+SSDI,2023,disabled_workers_asr,depressive_bipolar_related,20465.0,523834.0,3.9067719926541615,37,ssdi_diag_2023.web.txt,28,3,"Depressive, bipolar, and related disorders"
+SSDI,2023,disabled_workers_asr,developmental,455.0,523834.0,0.08685957765246242,37,ssdi_diag_2023.web.txt,25,3,Developmental disorders
+SSDI,2023,disabled_workers_asr,intellectual_disorders,6045.0,523834.0,1.1539915316684293,37,ssdi_diag_2023.web.txt,27,3,Intellectual disorders
+SSDI,2023,disabled_workers_asr,mental_other,12642.0,523834.0,2.413359957543802,37,ssdi_diag_2023.web.txt,31,3,Other mental disorders
+SSDI,2023,disabled_workers_asr,mental_total,66618.0,523834.0,12.717387569344487,40,ssdi_age_exact_table40.web.txt,221,6,all/mental
+SSDI,2023,disabled_workers_asr,musculoskeletal,177992.0,523834.0,33.97870317696064,37,ssdi_diag_2023.web.txt,38,3,Musculoskeletal system and connective tissue
+SSDI,2023,disabled_workers_asr,neoplasms,71319.0,523834.0,13.614809271639489,37,ssdi_diag_2023.web.txt,32,3,Neoplasms
+SSDI,2023,disabled_workers_asr,nervous_senses,50936.0,523834.0,9.723691092979838,37,ssdi_diag_2023.web.txt,39,3,Nervous system and sense organs
+SSDI,2023,disabled_workers_asr,neurocognitive,13881.0,523834.0,2.6498852689974304,37,ssdi_diag_2023.web.txt,29,3,Neurocognitive disorders
+SSDI,2023,disabled_workers_asr,schizophrenia_psychotic,9966.0,523834.0,1.9025111008449243,37,ssdi_diag_2023.web.txt,30,3,Schizophrenia spectrum and other psychotic disorders
+SSDI,2023,disabled_workers_asr,unknown,6565.0,523834.0,1.2532596204141007,37,ssdi_diag_2023.web.txt,43,3,Unknown
+SSDI,2024,disabled_workers_asr,all,594749.0,594749.0,100.0,37,ssdi_prior_diag.web.txt,19,3,Total
+SSDI,2024,disabled_workers_asr,autism_spectrum,5035.0,594749.0,0.8465756142507175,37,ssdi_prior_diag.web.txt,25,3,Autism spectrum disorders
+SSDI,2024,disabled_workers_asr,childhood_other,164.0,594749.0,0.027574657544611258,37,ssdi_prior_diag.web.txt,27,3,Childhood and adolescent disorders not elsewhere classified
+SSDI,2024,disabled_workers_asr,circulatory,64089.0,594749.0,10.775806264491408,37,ssdi_prior_diag.web.txt,36,3,Circulatory system
+SSDI,2024,disabled_workers_asr,depressive_bipolar_related,22707.0,594749.0,3.8179131028383404,37,ssdi_prior_diag.web.txt,29,3,"Depressive, bipolar, and related disorders"
+SSDI,2024,disabled_workers_asr,developmental,747.0,594749.0,0.12559920235258906,37,ssdi_prior_diag.web.txt,26,3,Developmental disorders
+SSDI,2024,disabled_workers_asr,intellectual_disorders,9580.0,594749.0,1.610763532179121,37,ssdi_prior_diag.web.txt,28,3,Intellectual disorders
+SSDI,2024,disabled_workers_asr,mental_other,14730.0,594749.0,2.476675034342218,37,ssdi_prior_diag.web.txt,32,3,Other mental disorders
+SSDI,2024,disabled_workers_asr,mental_total,79999.0,594749.0,13.450884322630218,40,ssdi_age_exact_table40.web.txt,222,6,all/mental
+SSDI,2024,disabled_workers_asr,musculoskeletal,209666.0,594749.0,35.252854565539415,37,ssdi_prior_diag.web.txt,39,3,Musculoskeletal system and connective tissue
+SSDI,2024,disabled_workers_asr,neoplasms,73887.0,594749.0,12.42322391462617,37,ssdi_prior_diag.web.txt,33,3,Neoplasms
+SSDI,2024,disabled_workers_asr,nervous_senses,56936.0,594749.0,9.573114036341382,37,ssdi_prior_diag.web.txt,40,3,Nervous system and sense organs
+SSDI,2024,disabled_workers_asr,neurocognitive,14797.0,594749.0,2.4879402907781265,37,ssdi_prior_diag.web.txt,30,3,Neurocognitive disorders
+SSDI,2024,disabled_workers_asr,schizophrenia_psychotic,12239.0,594749.0,2.057842888344495,37,ssdi_prior_diag.web.txt,31,3,Schizophrenia spectrum and other psychotic disorders
+SSDI,2024,disabled_workers_asr,unknown,8822.0,594749.0,1.483314810113174,37,ssdi_prior_diag.web.txt,44,3,Unknown
+SSDI,2025,disabled_workers_asr,all,633307.0,633307.0,100.0,37,ssdidiag.web.txt,20,3,Total
+SSDI,2025,disabled_workers_asr,autism_spectrum,4995.0,633307.0,0.7887170045491365,37,ssdidiag.web.txt,26,3,Autism spectrum disorders
+SSDI,2025,disabled_workers_asr,childhood_other,176.0,633307.0,0.027790629189318926,37,ssdidiag.web.txt,28,3,Childhood and adolescent disorders not elsewhere classified
+SSDI,2025,disabled_workers_asr,circulatory,71637.0,633307.0,11.311575586563862,37,ssdidiag.web.txt,37,3,Circulatory system
+SSDI,2025,disabled_workers_asr,depressive_bipolar_related,22463.0,633307.0,3.5469369515890397,37,ssdidiag.web.txt,30,3,"Depressive, bipolar, and related disorders"
+SSDI,2025,disabled_workers_asr,developmental,729.0,633307.0,0.11511004931257668,37,ssdidiag.web.txt,27,3,Developmental disorders
+SSDI,2025,disabled_workers_asr,intellectual_disorders,9242.0,633307.0,1.4593238350436677,37,ssdidiag.web.txt,29,3,Intellectual disorders
+SSDI,2025,disabled_workers_asr,mental_other,14262.0,633307.0,2.251988372148105,37,ssdidiag.web.txt,33,3,Other mental disorders
+SSDI,2025,disabled_workers_asr,mental_total,80554.0,633307.0,12.719581498388617,40,ssdi_age_exact_table40.web.txt,223,6,all/mental
+SSDI,2025,disabled_workers_asr,musculoskeletal,230519.0,633307.0,36.399250284617096,37,ssdidiag.web.txt,40,3,Musculoskeletal system and connective tissue
+SSDI,2025,disabled_workers_asr,neoplasms,74092.0,633307.0,11.699223283494419,37,ssdidiag.web.txt,34,3,Neoplasms
+SSDI,2025,disabled_workers_asr,nervous_senses,60925.0,633307.0,9.620136837268497,37,ssdidiag.web.txt,41,3,Nervous system and sense organs
+SSDI,2025,disabled_workers_asr,neurocognitive,15165.0,633307.0,2.394573248045577,37,ssdidiag.web.txt,31,3,Neurocognitive disorders
+SSDI,2025,disabled_workers_asr,schizophrenia_psychotic,13522.0,633307.0,2.135141408511196,37,ssdidiag.web.txt,32,3,Schizophrenia spectrum and other psychotic disorders
+SSDI,2025,disabled_workers_asr,unknown,11092.0,633307.0,1.7514412441359404,37,ssdidiag.web.txt,45,3,Unknown
+SSI,2015,18_64_asr,all,514676.0,514676.0,100.0,65,ssi_prior_awards.web.txt,124,7,Total
+SSI,2015,18_64_asr,autism_spectrum,10912.0,514676.0,2.120168805228921,65,ssi_prior_awards.web.txt,145,7,Autistic disorders
+SSI,2015,18_64_asr,childhood_other,983.0,514676.0,0.19099394570564782,65,ssi_prior_awards.web.txt,147,7,Childhood and adolescent disorders not elsewhere classified
+SSI,2015,18_64_asr,circulatory,50144.0,514676.0,9.742828497928794,65,ssi_prior_awards.web.txt,156,7,Circulatory system
+SSI,2015,18_64_asr,depressive_bipolar_related,53512.0,514676.0,10.397220775789041,65,ssi_prior_awards.web.txt,149,7,Mood disorders
+SSI,2015,18_64_asr,developmental,1323.0,514676.0,0.2570549238744375,65,ssi_prior_awards.web.txt,146,7,Developmental disorders
+SSI,2015,18_64_asr,intellectual_disorders,22952.0,514676.0,4.459504620382532,65,ssi_prior_awards.web.txt,148,7,Intellectual disability
+SSI,2015,18_64_asr,mental_other,20421.0,514676.0,3.967738927014277,65,ssi_prior_awards.web.txt,152,7,Other mental disorders
+SSI,2015,18_64_asr,mental_total,152730.0,514676.0,29.674979987409554,65,ssi_prior_awards.web.txt,145+147+149+146+148+152+150+151,7,Sum of eight mental subgroups
+SSI,2015,18_64_asr,musculoskeletal,138998.0,514676.0,27.00689365736891,65,ssi_prior_awards.web.txt,159,7,Musculoskeletal system and connective tissue
+SSI,2015,18_64_asr,neoplasms,33476.0,514676.0,6.504286191701187,65,ssi_prior_awards.web.txt,153,7,Neoplasms
+SSI,2015,18_64_asr,nervous_senses,37339.0,514676.0,7.254855481895406,65,ssi_prior_awards.web.txt,160,7,Nervous system and sense organs
+SSI,2015,18_64_asr,neurocognitive,13321.0,514676.0,2.588230265254257,65,ssi_prior_awards.web.txt,150,7,Organic mental disorders
+SSI,2015,18_64_asr,schizophrenia_psychotic,29306.0,514676.0,5.694067724160442,65,ssi_prior_awards.web.txt,151,7,Schizophrenic and other psychotic disorders
+SSI,2015,18_64_asr,unknown,13466.0,514676.0,2.6164033294733,65,ssi_prior_awards.web.txt,164,7,Unknown
+SSI,2016,18_64_asr,all,490120.0,490120.0,100.0,65,ssi_prior_awards.web.txt,124,8,Total
+SSI,2016,18_64_asr,autism_spectrum,11254.0,490120.0,2.2961723659511954,65,ssi_prior_awards.web.txt,145,8,Autistic disorders
+SSI,2016,18_64_asr,childhood_other,972.0,490120.0,0.19831877907451237,65,ssi_prior_awards.web.txt,147,8,Childhood and adolescent disorders not elsewhere classified
+SSI,2016,18_64_asr,circulatory,47647.0,490120.0,9.721496776299682,65,ssi_prior_awards.web.txt,156,8,Circulatory system
+SSI,2016,18_64_asr,depressive_bipolar_related,48591.0,490120.0,9.914102668734188,65,ssi_prior_awards.web.txt,149,8,Mood disorders
+SSI,2016,18_64_asr,developmental,1225.0,490120.0,0.24993879050028564,65,ssi_prior_awards.web.txt,146,8,Developmental disorders
+SSI,2016,18_64_asr,intellectual_disorders,22236.0,490120.0,4.5368481188280425,65,ssi_prior_awards.web.txt,148,8,Intellectual disability
+SSI,2016,18_64_asr,mental_other,19070.0,490120.0,3.8908838651758755,65,ssi_prior_awards.web.txt,152,8,Other mental disorders
+SSI,2016,18_64_asr,mental_total,144201.0,490120.0,29.421570227699338,65,ssi_prior_awards.web.txt,145+147+149+146+148+152+150+151,8,Sum of eight mental subgroups
+SSI,2016,18_64_asr,musculoskeletal,134741.0,490120.0,27.49143067003999,65,ssi_prior_awards.web.txt,159,8,Musculoskeletal system and connective tissue
+SSI,2016,18_64_asr,neoplasms,31577.0,490120.0,6.442707908267363,65,ssi_prior_awards.web.txt,153,8,Neoplasms
+SSI,2016,18_64_asr,nervous_senses,36252.0,490120.0,7.3965559454827385,65,ssi_prior_awards.web.txt,160,8,Nervous system and sense organs
+SSI,2016,18_64_asr,neurocognitive,12596.0,490120.0,2.56998286134008,65,ssi_prior_awards.web.txt,150,8,Organic mental disorders
+SSI,2016,18_64_asr,schizophrenia_psychotic,28257.0,490120.0,5.76532277809516,65,ssi_prior_awards.web.txt,151,8,Schizophrenic and other psychotic disorders
+SSI,2016,18_64_asr,unknown,12033.0,490120.0,2.4551130335428057,65,ssi_prior_awards.web.txt,164,8,Unknown
+SSI,2017,18_64_asr,all,491703.0,491703.0,100.0,65,ssi_awards.web.txt,122,1,Total
+SSI,2017,18_64_asr,autism_spectrum,12367.0,491703.0,2.5151361695983145,65,ssi_awards.web.txt,143,1,Autism spectrum disorders
+SSI,2017,18_64_asr,childhood_other,2091.0,491703.0,0.425256709843137,65,ssi_awards.web.txt,145,1,Childhood and adolescent disorders not elsewhere classified
+SSI,2017,18_64_asr,circulatory,44878.0,491703.0,9.127054339713201,65,ssi_awards.web.txt,154,1,Circulatory system
+SSI,2017,18_64_asr,depressive_bipolar_related,45580.0,491703.0,9.269823450334856,65,ssi_awards.web.txt,147,1,"Depressive, bipolar, and related disorders"
+SSI,2017,18_64_asr,developmental,1590.0,491703.0,0.3233659343140066,65,ssi_awards.web.txt,144,1,Developmental disorders
+SSI,2017,18_64_asr,intellectual_disorders,20870.0,491703.0,4.244432106373156,65,ssi_awards.web.txt,146,1,Intellectual disorders
+SSI,2017,18_64_asr,mental_other,19889.0,491703.0,4.044921426145458,65,ssi_awards.web.txt,150,1,Other mental disorders
+SSI,2017,18_64_asr,mental_total,143069.0,491703.0,29.09662946941548,65,ssi_awards.web.txt,143+145+147+144+146+150+148+149,1,Sum of eight mental subgroups
+SSI,2017,18_64_asr,musculoskeletal,136156.0,491703.0,27.690699466954644,65,ssi_awards.web.txt,157,1,Musculoskeletal system and connective tissue
+SSI,2017,18_64_asr,neoplasms,30705.0,491703.0,6.244623278686524,65,ssi_awards.web.txt,151,1,Neoplasms
+SSI,2017,18_64_asr,nervous_senses,37147.0,491703.0,7.554763749661889,65,ssi_awards.web.txt,158,1,Nervous system and sense organs
+SSI,2017,18_64_asr,neurocognitive,10786.0,491703.0,2.193600608497406,65,ssi_awards.web.txt,148,1,Neurocognitive disorders
+SSI,2017,18_64_asr,schizophrenia_psychotic,29896.0,491703.0,6.080093064309146,65,ssi_awards.web.txt,149,1,Schizophrenia spectrum and other psychotic disorders
+SSI,2017,18_64_asr,unknown,16707.0,491703.0,3.397782807914534,65,ssi_awards.web.txt,162,1,Unknown
+SSI,2018,18_64_asr,all,460289.0,460289.0,100.0,65,ssi_awards.web.txt,122,2,Total
+SSI,2018,18_64_asr,autism_spectrum,12452.0,460289.0,2.7052569146775176,65,ssi_awards.web.txt,143,2,Autism spectrum disorders
+SSI,2018,18_64_asr,childhood_other,2218.0,460289.0,0.4818711722417872,65,ssi_awards.web.txt,145,2,Childhood and adolescent disorders not elsewhere classified
+SSI,2018,18_64_asr,circulatory,43287.0,460289.0,9.404309031934284,65,ssi_awards.web.txt,154,2,Circulatory system
+SSI,2018,18_64_asr,depressive_bipolar_related,39997.0,460289.0,8.689540701602688,65,ssi_awards.web.txt,147,2,"Depressive, bipolar, and related disorders"
+SSI,2018,18_64_asr,developmental,1509.0,460289.0,0.32783751078127005,65,ssi_awards.web.txt,144,2,Developmental disorders
+SSI,2018,18_64_asr,intellectual_disorders,17890.0,460289.0,3.8866885804353353,65,ssi_awards.web.txt,146,2,Intellectual disorders
+SSI,2018,18_64_asr,mental_other,18073.0,460289.0,3.9264462109674576,65,ssi_awards.web.txt,150,2,Other mental disorders
+SSI,2018,18_64_asr,mental_total,129025.0,460289.0,28.03130207326267,65,ssi_awards.web.txt,143+145+147+144+146+150+148+149,2,Sum of eight mental subgroups
+SSI,2018,18_64_asr,musculoskeletal,130527.0,460289.0,28.35761880036238,65,ssi_awards.web.txt,157,2,Musculoskeletal system and connective tissue
+SSI,2018,18_64_asr,neoplasms,28513.0,460289.0,6.1945864446032814,65,ssi_awards.web.txt,151,2,Neoplasms
+SSI,2018,18_64_asr,nervous_senses,34823.0,460289.0,7.565464306120719,65,ssi_awards.web.txt,158,2,Nervous system and sense organs
+SSI,2018,18_64_asr,neurocognitive,9083.0,460289.0,1.9733254542254974,65,ssi_awards.web.txt,148,2,Neurocognitive disorders
+SSI,2018,18_64_asr,schizophrenia_psychotic,27803.0,460289.0,6.040335528331114,65,ssi_awards.web.txt,149,2,Schizophrenia spectrum and other psychotic disorders
+SSI,2018,18_64_asr,unknown,15793.0,460289.0,3.431105240403312,65,ssi_awards.web.txt,162,2,Unknown
+SSI,2019,18_64_asr,all,461553.0,461553.0,100.0,65,ssi_awards.web.txt,122,3,Total
+SSI,2019,18_64_asr,autism_spectrum,14399.0,461553.0,3.119685063253841,65,ssi_awards.web.txt,143,3,Autism spectrum disorders
+SSI,2019,18_64_asr,childhood_other,2377.0,461553.0,0.5150004441526759,65,ssi_awards.web.txt,145,3,Childhood and adolescent disorders not elsewhere classified
+SSI,2019,18_64_asr,circulatory,44478.0,461553.0,9.636596447211913,65,ssi_awards.web.txt,154,3,Circulatory system
+SSI,2019,18_64_asr,depressive_bipolar_related,37712.0,461553.0,8.170675957040686,65,ssi_awards.web.txt,147,3,"Depressive, bipolar, and related disorders"
+SSI,2019,18_64_asr,developmental,1418.0,461553.0,0.307223655788176,65,ssi_awards.web.txt,144,3,Developmental disorders
+SSI,2019,18_64_asr,intellectual_disorders,18469.0,461553.0,4.001490619712146,65,ssi_awards.web.txt,146,3,Intellectual disorders
+SSI,2019,18_64_asr,mental_other,18314.0,461553.0,3.9679083442204903,65,ssi_awards.web.txt,150,3,Other mental disorders
+SSI,2019,18_64_asr,mental_total,130934.0,461553.0,28.36813973693162,65,ssi_awards.web.txt,143+145+147+144+146+150+148+149,3,Sum of eight mental subgroups
+SSI,2019,18_64_asr,musculoskeletal,133803.0,461553.0,28.989736823290066,65,ssi_awards.web.txt,157,3,Musculoskeletal system and connective tissue
+SSI,2019,18_64_asr,neoplasms,29376.0,461553.0,6.364599515115274,65,ssi_awards.web.txt,151,3,Neoplasms
+SSI,2019,18_64_asr,nervous_senses,36170.0,461553.0,7.836586480859186,65,ssi_awards.web.txt,158,3,Nervous system and sense organs
+SSI,2019,18_64_asr,neurocognitive,8998.0,461553.0,1.9495052572510632,65,ssi_awards.web.txt,148,3,Neurocognitive disorders
+SSI,2019,18_64_asr,schizophrenia_psychotic,29247.0,461553.0,6.3366503955125415,65,ssi_awards.web.txt,149,3,Schizophrenia spectrum and other psychotic disorders
+SSI,2019,18_64_asr,unknown,7349.0,461553.0,1.5922331779882266,65,ssi_awards.web.txt,162,3,Unknown
+SSI,2020,18_64_asr,all,388825.0,388825.0,100.0,65,ssi_awards.web.txt,122,4,Total
+SSI,2020,18_64_asr,autism_spectrum,12821.0,388825.0,3.297370282260657,65,ssi_awards.web.txt,143,4,Autism spectrum disorders
+SSI,2020,18_64_asr,childhood_other,535.0,388825.0,0.13759403330547162,65,ssi_awards.web.txt,145,4,Childhood and adolescent disorders not elsewhere classified
+SSI,2020,18_64_asr,circulatory,38626.0,388825.0,9.934032019546068,65,ssi_awards.web.txt,154,4,Circulatory system
+SSI,2020,18_64_asr,depressive_bipolar_related,29864.0,388825.0,7.68057609464412,65,ssi_awards.web.txt,147,4,"Depressive, bipolar, and related disorders"
+SSI,2020,18_64_asr,developmental,1208.0,388825.0,0.3106796116504854,65,ssi_awards.web.txt,144,4,Developmental disorders
+SSI,2020,18_64_asr,intellectual_disorders,14521.0,388825.0,3.73458496753038,65,ssi_awards.web.txt,146,4,Intellectual disorders
+SSI,2020,18_64_asr,mental_other,16166.0,388825.0,4.157654471806082,65,ssi_awards.web.txt,150,4,Other mental disorders
+SSI,2020,18_64_asr,mental_total,108440.0,388825.0,27.889153218028675,65,ssi_awards.web.txt,143+145+147+144+146+150+148+149,4,Sum of eight mental subgroups
+SSI,2020,18_64_asr,musculoskeletal,114967.0,388825.0,29.56780042435543,65,ssi_awards.web.txt,157,4,Musculoskeletal system and connective tissue
+SSI,2020,18_64_asr,neoplasms,24832.0,388825.0,6.386420626245741,65,ssi_awards.web.txt,151,4,Neoplasms
+SSI,2020,18_64_asr,nervous_senses,29934.0,388825.0,7.698579052272874,65,ssi_awards.web.txt,158,4,Nervous system and sense organs
+SSI,2020,18_64_asr,neurocognitive,7173.0,388825.0,1.8447887867292483,65,ssi_awards.web.txt,148,4,Neurocognitive disorders
+SSI,2020,18_64_asr,schizophrenia_psychotic,26152.0,388825.0,6.725904970102231,65,ssi_awards.web.txt,149,4,Schizophrenia spectrum and other psychotic disorders
+SSI,2020,18_64_asr,unknown,4224.0,388825.0,1.0863499003407702,65,ssi_awards.web.txt,162,4,Unknown
+SSI,2021,18_64_asr,all,320468.0,320468.0,100.0,65,ssi_awards.web.txt,122,5,Total
+SSI,2021,18_64_asr,autism_spectrum,12319.0,320468.0,3.844065554127089,65,ssi_awards.web.txt,143,5,Autism spectrum disorders
+SSI,2021,18_64_asr,childhood_other,450.0,320468.0,0.14041963628193765,65,ssi_awards.web.txt,145,5,Childhood and adolescent disorders not elsewhere classified
+SSI,2021,18_64_asr,circulatory,31540.0,320468.0,9.84185628518292,65,ssi_awards.web.txt,154,5,Circulatory system
+SSI,2021,18_64_asr,depressive_bipolar_related,22248.0,320468.0,6.942346817778998,65,ssi_awards.web.txt,147,5,"Depressive, bipolar, and related disorders"
+SSI,2021,18_64_asr,developmental,994.0,320468.0,0.3101713743649912,65,ssi_awards.web.txt,144,5,Developmental disorders
+SSI,2021,18_64_asr,intellectual_disorders,13420.0,320468.0,4.187625597563564,65,ssi_awards.web.txt,146,5,Intellectual disorders
+SSI,2021,18_64_asr,mental_other,13565.0,320468.0,4.232871924809966,65,ssi_awards.web.txt,150,5,Other mental disorders
+SSI,2021,18_64_asr,mental_total,90402.0,320468.0,28.20936879813273,65,ssi_awards.web.txt,143+145+147+144+146+150+148+149,5,Sum of eight mental subgroups
+SSI,2021,18_64_asr,musculoskeletal,92373.0,320468.0,28.82440680504762,65,ssi_awards.web.txt,157,5,Musculoskeletal system and connective tissue
+SSI,2021,18_64_asr,neoplasms,20184.0,320468.0,6.298288752699177,65,ssi_awards.web.txt,151,5,Neoplasms
+SSI,2021,18_64_asr,nervous_senses,26027.0,320468.0,8.121559718911092,65,ssi_awards.web.txt,158,5,Nervous system and sense organs
+SSI,2021,18_64_asr,neurocognitive,6730.0,320468.0,2.100053671505423,65,ssi_awards.web.txt,148,5,Neurocognitive disorders
+SSI,2021,18_64_asr,schizophrenia_psychotic,20676.0,320468.0,6.451814221700762,65,ssi_awards.web.txt,149,5,Schizophrenia spectrum and other psychotic disorders
+SSI,2021,18_64_asr,unknown,3235.0,320468.0,1.0094611630490409,65,ssi_awards.web.txt,162,5,Unknown
+SSI,2022,18_64_asr,all,285697.0,285697.0,100.0,65,ssi_awards.web.txt,122,6,Total
+SSI,2022,18_64_asr,autism_spectrum,11885.0,285697.0,4.160001680101646,65,ssi_awards.web.txt,143,6,Autism spectrum disorders
+SSI,2022,18_64_asr,childhood_other,303.0,285697.0,0.106056416413193,65,ssi_awards.web.txt,145,6,Childhood and adolescent disorders not elsewhere classified
+SSI,2022,18_64_asr,circulatory,28877.0,285697.0,10.107561507471202,65,ssi_awards.web.txt,154,6,Circulatory system
+SSI,2022,18_64_asr,depressive_bipolar_related,17717.0,285697.0,6.2013251801734,65,ssi_awards.web.txt,147,6,"Depressive, bipolar, and related disorders"
+SSI,2022,18_64_asr,developmental,904.0,285697.0,0.31641914335817317,65,ssi_awards.web.txt,144,6,Developmental disorders
+SSI,2022,18_64_asr,intellectual_disorders,12028.0,285697.0,4.210054708309853,65,ssi_awards.web.txt,146,6,Intellectual disorders
+SSI,2022,18_64_asr,mental_other,11543.0,285697.0,4.040294437813488,65,ssi_awards.web.txt,150,6,Other mental disorders
+SSI,2022,18_64_asr,mental_total,78901.0,285697.0,27.6170208297602,65,ssi_awards.web.txt,143+145+147+144+146+150+148+149,6,Sum of eight mental subgroups
+SSI,2022,18_64_asr,musculoskeletal,77171.0,285697.0,27.011484194793784,65,ssi_awards.web.txt,157,6,Musculoskeletal system and connective tissue
+SSI,2022,18_64_asr,neoplasms,20049.0,285697.0,7.0175745632610775,65,ssi_awards.web.txt,151,6,Neoplasms
+SSI,2022,18_64_asr,nervous_senses,24413.0,285697.0,8.545066976552082,65,ssi_awards.web.txt,158,6,Nervous system and sense organs
+SSI,2022,18_64_asr,neurocognitive,6179.0,285697.0,2.1627808482413187,65,ssi_awards.web.txt,148,6,Neurocognitive disorders
+SSI,2022,18_64_asr,schizophrenia_psychotic,18342.0,285697.0,6.420088415349128,65,ssi_awards.web.txt,149,6,Schizophrenia spectrum and other psychotic disorders
+SSI,2022,18_64_asr,unknown,2904.0,285697.0,1.0164614959205032,65,ssi_awards.web.txt,162,6,Unknown
+SSI,2023,18_64_asr,all,300075.0,300075.0,100.0,65,ssi_awards.web.txt,122,7,Total
+SSI,2023,18_64_asr,autism_spectrum,13999.0,300075.0,4.66516704157294,65,ssi_awards.web.txt,143,7,Autism spectrum disorders
+SSI,2023,18_64_asr,childhood_other,287.0,300075.0,0.09564275597767224,65,ssi_awards.web.txt,145,7,Childhood and adolescent disorders not elsewhere classified
+SSI,2023,18_64_asr,circulatory,30359.0,300075.0,10.117137382321086,65,ssi_awards.web.txt,154,7,Circulatory system
+SSI,2023,18_64_asr,depressive_bipolar_related,16955.0,300075.0,5.650254103140881,65,ssi_awards.web.txt,147,7,"Depressive, bipolar, and related disorders"
+SSI,2023,18_64_asr,developmental,891.0,300075.0,0.2969257685578605,65,ssi_awards.web.txt,144,7,Developmental disorders
+SSI,2023,18_64_asr,intellectual_disorders,13747.0,300075.0,4.581188036324252,65,ssi_awards.web.txt,146,7,Intellectual disorders
+SSI,2023,18_64_asr,mental_other,11916.0,300075.0,3.971007248187953,65,ssi_awards.web.txt,150,7,Other mental disorders
+SSI,2023,18_64_asr,mental_total,83634.0,300075.0,27.871032241939517,65,ssi_awards.web.txt,143+145+147+144+146+150+148+149,7,Sum of eight mental subgroups
+SSI,2023,18_64_asr,musculoskeletal,79438.0,300075.0,26.472715154544698,65,ssi_awards.web.txt,157,7,Musculoskeletal system and connective tissue
+SSI,2023,18_64_asr,neoplasms,21367.0,300075.0,7.120553195034574,65,ssi_awards.web.txt,151,7,Neoplasms
+SSI,2023,18_64_asr,nervous_senses,26666.0,300075.0,8.886445055402817,65,ssi_awards.web.txt,158,7,Nervous system and sense organs
+SSI,2023,18_64_asr,neurocognitive,6743.0,300075.0,2.2471048904440556,65,ssi_awards.web.txt,148,7,Neurocognitive disorders
+SSI,2023,18_64_asr,schizophrenia_psychotic,19096.0,300075.0,6.3637423977339,65,ssi_awards.web.txt,149,7,Schizophrenia spectrum and other psychotic disorders
+SSI,2023,18_64_asr,unknown,2841.0,300075.0,0.9467633091727068,65,ssi_awards.web.txt,162,7,Unknown
+SSI,2024,18_64_asr,all,359360.0,359360.0,100.0,65,ssi_awards.web.txt,122,8,Total
+SSI,2024,18_64_asr,autism_spectrum,17034.0,359360.0,4.740093499554764,65,ssi_awards.web.txt,143,8,Autism spectrum disorders
+SSI,2024,18_64_asr,childhood_other,309.0,359360.0,0.08598619768477293,65,ssi_awards.web.txt,145,8,Childhood and adolescent disorders not elsewhere classified
+SSI,2024,18_64_asr,circulatory,36242.0,359360.0,10.085151380231522,65,ssi_awards.web.txt,154,8,Circulatory system
+SSI,2024,18_64_asr,depressive_bipolar_related,20306.0,359360.0,5.65060106856634,65,ssi_awards.web.txt,147,8,"Depressive, bipolar, and related disorders"
+SSI,2024,18_64_asr,developmental,1176.0,359360.0,0.3272484416740873,65,ssi_awards.web.txt,144,8,Developmental disorders
+SSI,2024,18_64_asr,intellectual_disorders,17117.0,359360.0,4.763190115761353,65,ssi_awards.web.txt,146,8,Intellectual disorders
+SSI,2024,18_64_asr,mental_other,14449.0,359360.0,4.020759127337489,65,ssi_awards.web.txt,150,8,Other mental disorders
+SSI,2024,18_64_asr,mental_total,101200.0,359360.0,28.161175422974175,65,ssi_awards.web.txt,143+145+147+144+146+150+148+149,8,Sum of eight mental subgroups
+SSI,2024,18_64_asr,musculoskeletal,100322.0,359360.0,27.916852181656278,65,ssi_awards.web.txt,157,8,Musculoskeletal system and connective tissue
+SSI,2024,18_64_asr,neoplasms,22161.0,359360.0,6.166796527159394,65,ssi_awards.web.txt,151,8,Neoplasms
+SSI,2024,18_64_asr,nervous_senses,31538.0,359360.0,8.776157613535174,65,ssi_awards.web.txt,158,8,Nervous system and sense organs
+SSI,2024,18_64_asr,neurocognitive,7583.0,359360.0,2.110140249332146,65,ssi_awards.web.txt,148,8,Neurocognitive disorders
+SSI,2024,18_64_asr,schizophrenia_psychotic,23226.0,359360.0,6.463156723063223,65,ssi_awards.web.txt,149,8,Schizophrenia spectrum and other psychotic disorders
+SSI,2024,18_64_asr,unknown,5002.0,359360.0,1.3919189670525378,65,ssi_awards.web.txt,162,8,Unknown
+SSI,2025,18_64_asr,all,381492.0,381492.0,100.0,65,ssi_awards.web.txt,122,9,Total
+SSI,2025,18_64_asr,autism_spectrum,18898.0,381492.0,4.9537080725152824,65,ssi_awards.web.txt,143,9,Autism spectrum disorders
+SSI,2025,18_64_asr,childhood_other,265.0,381492.0,0.06946410409654724,65,ssi_awards.web.txt,145,9,Childhood and adolescent disorders not elsewhere classified
+SSI,2025,18_64_asr,circulatory,39759.0,381492.0,10.421974772734421,65,ssi_awards.web.txt,154,9,Circulatory system
+SSI,2025,18_64_asr,depressive_bipolar_related,20281.0,381492.0,5.316232057290848,65,ssi_awards.web.txt,147,9,"Depressive, bipolar, and related disorders"
+SSI,2025,18_64_asr,developmental,1155.0,381492.0,0.3027586423830644,65,ssi_awards.web.txt,144,9,Developmental disorders
+SSI,2025,18_64_asr,intellectual_disorders,17878.0,381492.0,4.686336803917251,65,ssi_awards.web.txt,146,9,Intellectual disorders
+SSI,2025,18_64_asr,mental_other,13629.0,381492.0,3.57255198012016,65,ssi_awards.web.txt,150,9,Other mental disorders
+SSI,2025,18_64_asr,mental_total,105035.0,381492.0,27.532687448229584,65,ssi_awards.web.txt,143+145+147+144+146+150+148+149,9,Sum of eight mental subgroups
+SSI,2025,18_64_asr,musculoskeletal,109390.0,381492.0,28.674257913665294,65,ssi_awards.web.txt,157,9,Musculoskeletal system and connective tissue
+SSI,2025,18_64_asr,neoplasms,21849.0,381492.0,5.727249850586644,65,ssi_awards.web.txt,151,9,Neoplasms
+SSI,2025,18_64_asr,nervous_senses,33101.0,381492.0,8.67672192339551,65,ssi_awards.web.txt,158,9,Nervous system and sense organs
+SSI,2025,18_64_asr,neurocognitive,7408.0,381492.0,1.9418493703668753,65,ssi_awards.web.txt,148,9,Neurocognitive disorders
+SSI,2025,18_64_asr,schizophrenia_psychotic,25521.0,381492.0,6.689786417539556,65,ssi_awards.web.txt,149,9,Schizophrenia spectrum and other psychotic disorders
+SSI,2025,18_64_asr,unknown,7216.0,381492.0,1.8915206609837165,65,ssi_awards.web.txt,162,9,Unknown

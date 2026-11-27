@@ -1,0 +1,14 @@
+/data/phase2a/raw/
+/data/phase2b/
+/data/sample/cps_link_sample.csv
+/publication/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.zip
+*.part
+__pycache__/
+*.py[cod]
+.DS_Store

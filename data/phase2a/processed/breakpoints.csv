@@ -1,0 +1,14 @@
+series,period,event,source
+CPS,each January,Annual population controls; levels not chained,https://www.bls.gov/cps/documentation.htm
+CPS,2020-03,COVID-19: collection disruption and employment misclassification,https://www.bls.gov/covid19/effects-of-covid-19-pandemic-and-response-on-the-employment-situation-news-release.htm
+CPS,2022-01,Population controls use 2020 Census blended base,https://www.bls.gov/cps/documentation.htm#pop
+CPS,2025-04/2026-07,2020 Census sample redesign phased in,https://www.bls.gov/cps/methods/sample_redesign_2025.htm
+CPS,2025-10,No observation: federal shutdown,https://www.bls.gov/cps/methods/2025-federal-government-shutdown-impact-cps.htm
+CPS,2025-04,Use July 2025 reissued April weights,https://www.census.gov/programs-surveys/cps/data/datasets/cps-basic-footnotes.html
+CPS,2025-11,Post-shutdown weighting and survey operations,https://www.bls.gov/cps/methods/2025-federal-government-shutdown-impact-cps.htm
+CPS,2026-01,New population controls; BLS revised January with February release,https://www.bls.gov/cps/methods/2025-federal-government-shutdown-impact-cps.htm
+SSA,2024-06,Past relevant work rule effective 2024-06-22; June is mixed,https://www.ssa.gov/OP_Home/rulings/di/02/SSR2024-02-di-02.html
+SSA,2020-03,COVID-19; SSI administrative adjustments affect terminations,https://www.ssa.gov/policy/docs/statcomps/ssi_asr/2025/sect11.html
+SSA,2020,ADHD diagnostic recoding in statistical reports,https://www.ssa.gov/policy/docs/statcomps/ssi_asr/
+BTOS,2025-11-17,Collection of broad any-function AI wording starts,https://www.census.gov/library/stories/2026/05/ai-use-businesses.html
+BTOS,2026-10-19,Collection under SI wording starts,https://www.census.gov/programs-surveys/btos/about/faq.html

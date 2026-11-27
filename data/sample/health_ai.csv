@@ -1,0 +1,4 @@
+period,period_basis,scope,indicator,value,unit,source_id
+2026-05-03,btos_period_end,national,current_ai_any_business_function,19.8,percent,D01
+2026-05-03,btos_period_end,information,current_ai_any_business_function,39.7,percent,D01
+2026-05-03,btos_period_end,finance_and_insurance,current_ai_any_business_function,33.9,percent,D01
